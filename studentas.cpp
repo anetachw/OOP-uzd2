@@ -25,6 +25,8 @@ Studentas::~Studentas() {
     pavarde_.clear();
     paz_.clear();
     egzaminas_ = 0;
+    galutinis_vid_ = 0.0;
+    galutinis_med_ = 0.0;
 }
 
 Studentas::Studentas(const Studentas& other)
