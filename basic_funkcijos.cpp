@@ -116,8 +116,12 @@ void demonstracija(){
 
     Studentas s2(s1);
     std::cout << "\nNukopijuotas studentas2 naudojant kopijavimo konstruktorių:\n" << s2 << "\n";
-
+   
+    std::istringstream studentas3("Emilija Jonaite 6 7 8 10 4 7");
     Studentas s3;
+    s3 = studentas3;
+    std::cout << "\nNaujas sukurtas studentas3:\n" << s3 << "\n";
+
     s3 = s1;
     std::cout << "\nPriskirtas studentas3 per operator=:\n" << s3 << "\n";
 
