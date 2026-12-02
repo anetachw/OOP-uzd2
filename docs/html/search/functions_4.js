@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['readstudent_0',['readStudent',['../class_studentas.html#a975844a2893c2c5718cc83fcfc92e5c8',1,'Studentas']]]
+  ['pavarde_0',['pavarde',['../class_zmogus.html#a24b5b4208f386916dc5c1ccf006bdedf',1,'Zmogus']]],
+  ['paz_1',['paz',['../class_studentas.html#a971780f8420ace8a66c3a589371cb1ff',1,'Studentas']]]
 ];

@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['dalijimo_20strategiju_20palyginimo_20rezultatai_3a_0',['Dalijimo strategiju palyginimo rezultatai:',['../index.html#autotoc_md18',1,'']]],
-  ['duomenų_20įvestis_1',['1. Duomenų įvestis',['../index.html#autotoc_md25',1,'']]],
-  ['duomenų_20išvestis_2',['2. Duomenų išvestis',['../index.html#autotoc_md26',1,'']]]
+  ['c_0',['Studentų valdymo sistema C++',['../index.html',1,'']]],
+  ['compareegzaminas_1',['compareEgzaminas',['../studentas_8h.html#abdc66a535629912f0a6cbee53608d833',1,'studentas.cpp']]],
+  ['comparegalbalas_2',['compareGalBalas',['../studentas_8h.html#a121a5490de05ae4269fdb5c63a830a46',1,'studentas.cpp']]],
+  ['comparevp_3',['compareVP',['../studentas_8h.html#aedb7cc2e46a7ec8d5d9259df7fee6cba',1,'studentas.cpp']]]
 ];

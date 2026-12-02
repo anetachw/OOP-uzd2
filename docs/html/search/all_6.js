@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['c_0',['Studentų valdymo sistema C++',['../index.html',1,'']]]
+  ['basic_5ffunkcijos_2eh_0',['basic_funkcijos.h',['../basic__funkcijos_8h.html',1,'']]]
 ];

@@ -1,3 +1,8 @@
+/**
+ * @file studentas.h
+ * @brief Abstrakti Zmogus ir išvestinė Studentas klasės bei jų metodai.
+ */
+
 #pragma once
 
 #include <string>

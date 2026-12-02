@@ -1,8 +1,6 @@
 var searchData=
 [
-  ['readstudent_0',['readStudent',['../class_studentas.html#a975844a2893c2c5718cc83fcfc92e5c8',1,'Studentas']]],
-  ['realizacija_1',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
-  ['releaso_20ypatumai_3a_2',['releaso ypatumai:',['../index.html#autotoc_md12',1,'Pagrindiniai releaso ypatumai:'],['../index.html#autotoc_md17',1,'Pagrindiniai releaso ypatumai:'],['../index.html#autotoc_md21',1,'Pagrindiniai releaso ypatumai:']]],
-  ['rezultatai_3',['rezultatai',['../index.html#autotoc_md47',1,'Klasės rezultatai'],['../index.html#autotoc_md46',1,'Struktūros rezultatai']]],
-  ['rezultatai_3a_4',['rezultatai:',['../index.html#autotoc_md18',1,'Dalijimo strategiju palyginimo rezultatai:'],['../index.html#autotoc_md32',1,'v0.2 rezultatai:'],['../index.html#autotoc_md34',1,'v0.3 rezultatai:'],['../index.html#autotoc_md38',1,'v0.3.1 rezultatai:'],['../index.html#autotoc_md41',1,'v1.0 rezultatai:'],['../index.html#autotoc_md45',1,'v1.1 rezultatai:'],['../index.html#autotoc_md49',1,'v1.2 rezultatai:'],['../index.html#autotoc_md51',1,'v1.5 rezultatai:']]]
+  ['operator_3c_3c_0',['operator&lt;&lt;',['../studentas_8h.html#a4062cbd3f4c44fac2063e38cfa00a8cf',1,'studentas.cpp']]],
+  ['operator_3d_1',['operator=',['../class_studentas.html#a25bcc531503d3bc490dab4a656e3b8e9',1,'Studentas']]],
+  ['operator_3e_3e_2',['operator&gt;&gt;',['../studentas_8h.html#ac63003b577b137ac6ad5b1fb176bd59a',1,'studentas.cpp']]]
 ];

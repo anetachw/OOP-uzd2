@@ -1,3 +1,8 @@
+/**
+ * @file template_funkcijos.h
+ * @brief Pagrindinės programos šabloninės funkcijos
+ */
+
 #pragma once 
 
 #include "studentas.h"

@@ -1,27 +1,30 @@
 var indexSectionsWithContent =
 {
-  0: "01235acdefgikmnoprsvyz~į",
+  0: "01235abcdefgiklmnoprstvyz~į",
   1: "sz",
-  2: "egoprsvz~",
-  3: "pv",
-  4: "01235acdfikmnprsvyį"
+  2: "blstv",
+  3: "cegoprsvz~",
+  4: "pv",
+  5: "01235acdfikmnprsvyį"
 };
 
 var indexSectionNames =
 {
   0: "all",
   1: "classes",
-  2: "functions",
-  3: "variables",
-  4: "pages"
+  2: "files",
+  3: "functions",
+  4: "variables",
+  5: "pages"
 };
 
 var indexSectionLabels =
 {
   0: "Visi",
   1: "Klasės",
-  2: "Funkcijos",
-  3: "Kintamieji",
-  4: "Puslapiai"
+  2: "Failai",
+  3: "Funkcijos",
+  4: "Kintamieji",
+  5: "Puslapiai"
 };
 

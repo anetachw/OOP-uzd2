@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['metodų_20veikimas_0',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]]
+  ['klasės_20rezultatai_0',['Klasės rezultatai',['../index.html#autotoc_md47',1,'']]]
 ];

@@ -1,3 +1,8 @@
+/**
+ * @file vector_funkcijos.h
+ * @brief Pagalbinės funkcijos darbui su std::vector konteineriu.
+ */
+
 #pragma once 
 
 #include "studentas.h"

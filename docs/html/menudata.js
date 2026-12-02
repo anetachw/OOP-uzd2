@@ -33,4 +33,7 @@ var menudata={children:[
 {text:"Funkcijos",url:"functions_func.html"},
 {text:"Kintamieji",url:"functions_vars.html"}]}]},
 {text:"Failai",url:"files.html",children:[
-{text:"Failai",url:"files.html"}]}]}
+{text:"Failai",url:"files.html"},
+{text:"Failų Nariai",url:"globals.html",children:[
+{text:"Visi",url:"globals.html"},
+{text:"Funkcijos",url:"globals_func.html"}]}]}]}

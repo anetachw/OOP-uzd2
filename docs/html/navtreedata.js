@@ -37,7 +37,11 @@ var NAVTREE =
       ] ]
     ] ],
     [ "Failai", "files.html", [
-      [ "Failai", "files.html", "files_dup" ]
+      [ "Failai", "files.html", "files_dup" ],
+      [ "Failų Nariai", "globals.html", [
+        [ "Visi", "globals.html", null ],
+        [ "Funkcijos", "globals_func.html", null ]
+      ] ]
     ] ]
   ] ]
 ];

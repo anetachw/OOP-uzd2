@@ -1,5 +1,31 @@
 var searchData=
 [
-  ['_7estudentas_0',['~Studentas',['../class_studentas.html#a1842a8cc1832df3ff02680383f473d98',1,'Studentas']]],
-  ['_7ezmogus_1',['~Zmogus',['../class_zmogus.html#a111f690f499186555a4f318cb1868f32',1,'Zmogus']]]
+  ['v0_201_20pradinė_20realizacija_0',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
+  ['v0_202_1',['Versija v0.2',['../index.html#autotoc_md8',1,'']]],
+  ['v0_202_20rezultatai_3a_2',['v0.2 rezultatai:',['../index.html#autotoc_md32',1,'']]],
+  ['v0_203_3',['Versija v0.3',['../index.html#autotoc_md11',1,'']]],
+  ['v0_203_201_4',['Versija v0.3.1',['../index.html#autotoc_md14',1,'']]],
+  ['v0_203_201_20rezultatai_3a_5',['v0.3.1 rezultatai:',['../index.html#autotoc_md38',1,'']]],
+  ['v0_203_20rezultatai_3a_6',['v0.3 rezultatai:',['../index.html#autotoc_md34',1,'']]],
+  ['v1_200_7',['Versija v1.0',['../index.html#autotoc_md16',1,'']]],
+  ['v1_200_20rezultatai_3a_8',['v1.0 rezultatai:',['../index.html#autotoc_md41',1,'']]],
+  ['v1_201_9',['Versija v1.1',['../index.html#autotoc_md20',1,'']]],
+  ['v1_201_20rezultatai_3a_10',['v1.1 rezultatai:',['../index.html#autotoc_md45',1,'']]],
+  ['v1_202_11',['Versija v1.2',['../index.html#autotoc_md23',1,'']]],
+  ['v1_202_20rezultatai_3a_12',['v1.2 rezultatai:',['../index.html#autotoc_md49',1,'']]],
+  ['v1_205_13',['Versija v1.5',['../index.html#autotoc_md28',1,'']]],
+  ['v1_205_20rezultatai_3a_14',['v1.5 rezultatai:',['../index.html#autotoc_md51',1,'']]],
+  ['valdymo_20sistema_20c_15',['Studentų valdymo sistema C++',['../index.html',1,'']]],
+  ['vardas_16',['vardas',['../class_zmogus.html#a03de7738fc8f68275e401a3b96954cf0',1,'Zmogus']]],
+  ['vardas_5f_17',['vardas_',['../class_zmogus.html#a80e72cd553492344884a264a72ce33d2',1,'Zmogus']]],
+  ['vector_5ffunkcijos_2eh_18',['vector_funkcijos.h',['../vector__funkcijos_8h.html',1,'']]],
+  ['veikimas_19',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]],
+  ['versija_20v0_201_20pradinė_20realizacija_20',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
+  ['versija_20v0_202_21',['Versija v0.2',['../index.html#autotoc_md8',1,'']]],
+  ['versija_20v0_203_22',['Versija v0.3',['../index.html#autotoc_md11',1,'']]],
+  ['versija_20v0_203_201_23',['Versija v0.3.1',['../index.html#autotoc_md14',1,'']]],
+  ['versija_20v1_200_24',['Versija v1.0',['../index.html#autotoc_md16',1,'']]],
+  ['versija_20v1_201_25',['Versija v1.1',['../index.html#autotoc_md20',1,'']]],
+  ['versija_20v1_202_26',['Versija v1.2',['../index.html#autotoc_md23',1,'']]],
+  ['versija_20v1_205_27',['Versija v1.5',['../index.html#autotoc_md28',1,'']]]
 ];

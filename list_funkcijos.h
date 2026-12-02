@@ -1,3 +1,8 @@
+/**
+ * @file list_funkcijos.h
+ * @brief Pagalbinės funkcijos darbui su std::list konteineriu.
+ */
+
 #pragma once 
 
 #include "studentas.h"

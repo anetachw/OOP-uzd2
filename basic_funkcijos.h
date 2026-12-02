@@ -1,3 +1,8 @@
+/**
+ * @file basic_funkcijos.h
+ * @brief Pagalbinės funkcijos testinių failų generavimui, įvesties tikrinimui, klasių demonstracijai ir meniu atvaizdavimui. 
+ */
+
 #pragma once 
 
 #include "studentas.h"

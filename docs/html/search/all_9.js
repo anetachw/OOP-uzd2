@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['funkcijos_3a_0',['funkcijos:',['../index.html#autotoc_md9',1,'Naujos funkcijos:'],['../index.html#autotoc_md6',1,'Pagrindinės funkcijos:']]]
+  ['egz_0',['egz',['../class_studentas.html#a5fde327b128bf9763233e09485d5cdaf',1,'Studentas']]]
 ];

@@ -1,6 +1,7 @@
 var NAVTREEINDEX0 =
 {
 "annotated.html":[1,0],
+"basic__funkcijos_8h.html":[2,0,0],
 "basic__funkcijos_8h_source.html":[2,0,0],
 "class_studentas.html":[1,0,0],
 "class_studentas.html#a00d6db6706f5e4182d3677ea4e90de61":[1,0,0,1],
@@ -33,12 +34,23 @@ var NAVTREEINDEX0 =
 "functions.html":[1,3,0],
 "functions_func.html":[1,3,1],
 "functions_vars.html":[1,3,2],
+"globals.html":[2,1,0],
+"globals_func.html":[2,1,1],
 "hierarchy.html":[1,2],
 "index.html":[],
 "index.html":[0],
+"list__funkcijos_8h.html":[2,0,1],
 "list__funkcijos_8h_source.html":[2,0,1],
 "pages.html":[],
+"studentas_8h.html":[2,0,2],
+"studentas_8h.html#a121a5490de05ae4269fdb5c63a830a46":[2,0,2,3],
+"studentas_8h.html#a4062cbd3f4c44fac2063e38cfa00a8cf":[2,0,2,5],
+"studentas_8h.html#abdc66a535629912f0a6cbee53608d833":[2,0,2,2],
+"studentas_8h.html#ac63003b577b137ac6ad5b1fb176bd59a":[2,0,2,6],
+"studentas_8h.html#aedb7cc2e46a7ec8d5d9259df7fee6cba":[2,0,2,4],
 "studentas_8h_source.html":[2,0,2],
+"template__funkcijos_8h.html":[2,0,3],
 "template__funkcijos_8h_source.html":[2,0,3],
+"vector__funkcijos_8h.html":[2,0,4],
 "vector__funkcijos_8h_source.html":[2,0,4]
 };

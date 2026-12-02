@@ -1,15 +1,11 @@
 var searchData=
 [
-  ['setegzaminas_0',['setEgzaminas',['../class_studentas.html#af05b2d44e906fc5a92a23b28d7ffda95',1,'Studentas']]],
-  ['setpavarde_1',['setPavarde',['../class_zmogus.html#a604c508fa587671a7d1df8f0522c63e9',1,'Zmogus']]],
-  ['setpazymis_2',['setPazymis',['../class_studentas.html#a76abb2bf394fd6f8dbb0e3b9686580d0',1,'Studentas']]],
-  ['setvardas_3',['setVardas',['../class_zmogus.html#a1cfb82338adcdbeecccebb8c77b4aaf4',1,'Zmogus']]],
-  ['sistema_20c_4',['Studentų valdymo sistema C++',['../index.html',1,'']]],
-  ['spartos_20analizė_5',['Spartos analizė',['../index.html#autotoc_md30',1,'']]],
-  ['std_3a_3alist_6',['std::list',['../index.html#autotoc_md36',1,'std::list'],['../index.html#autotoc_md39',1,'std::list'],['../index.html#autotoc_md43',1,'std::list']]],
-  ['std_3a_3avector_7',['std::vector',['../index.html#autotoc_md35',1,'std::vector'],['../index.html#autotoc_md42',1,'std::vector']]],
-  ['strategiju_20palyginimo_20rezultatai_3a_8',['Dalijimo strategiju palyginimo rezultatai:',['../index.html#autotoc_md18',1,'']]],
-  ['struktūros_20rezultatai_9',['Struktūros rezultatai',['../index.html#autotoc_md46',1,'']]],
-  ['studentų_20valdymo_20sistema_20c_10',['Studentų valdymo sistema C++',['../index.html',1,'']]],
-  ['studentas_11',['Studentas',['../class_studentas.html',1,'Studentas'],['../class_studentas.html#ab459e995e8c9b24cdc9aec5b09a66539',1,'Studentas::Studentas()'],['../class_studentas.html#a00d6db6706f5e4182d3677ea4e90de61',1,'Studentas::Studentas(std::istream &amp;is)'],['../class_studentas.html#aef0484fe46cf05746f8ffc0d083fcf3e',1,'Studentas::Studentas(const Studentas &amp;other)']]]
+  ['pagrindinės_20funkcijos_3a_0',['Pagrindinės funkcijos:',['../index.html#autotoc_md6',1,'']]],
+  ['pagrindiniai_20releaso_20ypatumai_3a_1',['Pagrindiniai releaso ypatumai:',['../index.html#autotoc_md12',1,'Pagrindiniai releaso ypatumai:'],['../index.html#autotoc_md17',1,'Pagrindiniai releaso ypatumai:'],['../index.html#autotoc_md21',1,'Pagrindiniai releaso ypatumai:']]],
+  ['palyginimo_20rezultatai_3a_2',['Dalijimo strategiju palyginimo rezultatai:',['../index.html#autotoc_md18',1,'']]],
+  ['pavarde_3',['pavarde',['../class_zmogus.html#a24b5b4208f386916dc5c1ccf006bdedf',1,'Zmogus']]],
+  ['pavarde_5f_4',['pavarde_',['../class_zmogus.html#a85cd6103a5f887059263d15413a3f081',1,'Zmogus']]],
+  ['paz_5',['paz',['../class_studentas.html#a971780f8420ace8a66c3a589371cb1ff',1,'Studentas']]],
+  ['perdengtų_20įvesties_20ir_20išvesties_20metodų_20veikimas_6',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]],
+  ['pradinė_20realizacija_7',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]]
 ];

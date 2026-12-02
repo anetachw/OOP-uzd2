@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['_7estudentas_0',['~Studentas',['../class_studentas.html#a1842a8cc1832df3ff02680383f473d98',1,'Studentas']]],
-  ['_7ezmogus_1',['~Zmogus',['../class_zmogus.html#a111f690f499186555a4f318cb1868f32',1,'Zmogus']]]
+  ['zmogus_0',['Zmogus',['../class_zmogus.html#a905fef3b8ad421a6d023c7ebc295f48e',1,'Zmogus::Zmogus()=default'],['../class_zmogus.html#adadfe5845f62fbce03263b7787610d69',1,'Zmogus::Zmogus(std::string vardas, std::string pavarde)']]],
+  ['zmogus_5finfo_1',['zmogus_info',['../class_zmogus.html#acda2eb940344969ba319a8c96ee86ff9',1,'Zmogus::zmogus_info()'],['../class_studentas.html#ae231aff0460f8bebde7698a165b6fae4',1,'Studentas::zmogus_info()']]]
 ];

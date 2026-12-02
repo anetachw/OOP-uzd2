@@ -1,7 +1,6 @@
 var searchData=
 [
-  ['išvesties_20metodų_20veikimas_0',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]],
-  ['išvestis_1',['2. Duomenų išvestis',['../index.html#autotoc_md26',1,'']]],
-  ['instrukcija_2',['instrukcija',['../index.html#autotoc_md1',1,'Įdiegimo instrukcija'],['../index.html#autotoc_md3',1,'Naudojimosi instrukcija']]],
-  ['ir_20išvesties_20metodų_20veikimas_3',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]]
+  ['galbalas_0',['galBalas',['../class_studentas.html#aec2debe11decf8a0a302c8a0dc806c31',1,'Studentas']]],
+  ['galutinis_5fmed_1',['galutinis_med',['../class_studentas.html#a6ad076a3d5afc1ec6eb1151a4af3d14a',1,'Studentas']]],
+  ['galutinis_5fvid_2',['galutinis_vid',['../class_studentas.html#a1d14d35a6aa1163f188a2aacb7f31db5',1,'Studentas']]]
 ];
