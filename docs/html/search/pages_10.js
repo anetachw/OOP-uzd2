@@ -1,0 +1,28 @@
+var searchData=
+[
+  ['v0_201_20pradinė_20realizacija_0',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
+  ['v0_202_1',['Versija v0.2',['../index.html#autotoc_md8',1,'']]],
+  ['v0_202_20rezultatai_3a_2',['v0.2 rezultatai:',['../index.html#autotoc_md32',1,'']]],
+  ['v0_203_3',['Versija v0.3',['../index.html#autotoc_md11',1,'']]],
+  ['v0_203_201_4',['Versija v0.3.1',['../index.html#autotoc_md14',1,'']]],
+  ['v0_203_201_20rezultatai_3a_5',['v0.3.1 rezultatai:',['../index.html#autotoc_md38',1,'']]],
+  ['v0_203_20rezultatai_3a_6',['v0.3 rezultatai:',['../index.html#autotoc_md34',1,'']]],
+  ['v1_200_7',['Versija v1.0',['../index.html#autotoc_md16',1,'']]],
+  ['v1_200_20rezultatai_3a_8',['v1.0 rezultatai:',['../index.html#autotoc_md41',1,'']]],
+  ['v1_201_9',['Versija v1.1',['../index.html#autotoc_md20',1,'']]],
+  ['v1_201_20rezultatai_3a_10',['v1.1 rezultatai:',['../index.html#autotoc_md45',1,'']]],
+  ['v1_202_11',['Versija v1.2',['../index.html#autotoc_md23',1,'']]],
+  ['v1_202_20rezultatai_3a_12',['v1.2 rezultatai:',['../index.html#autotoc_md49',1,'']]],
+  ['v1_205_13',['Versija v1.5',['../index.html#autotoc_md28',1,'']]],
+  ['v1_205_20rezultatai_3a_14',['v1.5 rezultatai:',['../index.html#autotoc_md51',1,'']]],
+  ['valdymo_20sistema_20c_15',['Studentų valdymo sistema C++',['../index.html',1,'']]],
+  ['veikimas_16',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]],
+  ['versija_20v0_201_20pradinė_20realizacija_17',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
+  ['versija_20v0_202_18',['Versija v0.2',['../index.html#autotoc_md8',1,'']]],
+  ['versija_20v0_203_19',['Versija v0.3',['../index.html#autotoc_md11',1,'']]],
+  ['versija_20v0_203_201_20',['Versija v0.3.1',['../index.html#autotoc_md14',1,'']]],
+  ['versija_20v1_200_21',['Versija v1.0',['../index.html#autotoc_md16',1,'']]],
+  ['versija_20v1_201_22',['Versija v1.1',['../index.html#autotoc_md20',1,'']]],
+  ['versija_20v1_202_23',['Versija v1.2',['../index.html#autotoc_md23',1,'']]],
+  ['versija_20v1_205_24',['Versija v1.5',['../index.html#autotoc_md28',1,'']]]
+];
