@@ -3,6 +3,7 @@
 #include "template_funkcijos.h"
 #include <sstream>
 #include <iomanip>
+#include <utility>
 
 Zmogus::~Zmogus() {};
 
@@ -34,7 +35,7 @@ Studentas::Studentas(const Studentas& other)
       paz_(other.paz_), 
       egzaminas_(other.egzaminas_), 
       galutinis_vid_(other.galutinis_vid_), 
-      galutinis_med_(other.galutinis_med_) {};
+      galutinis_med_(other.galutinis_med_) {}
 
 
 Studentas& Studentas::operator=(const Studentas& other) {
@@ -44,6 +45,32 @@ Studentas& Studentas::operator=(const Studentas& other) {
         egzaminas_ = other.egzaminas_;
         galutinis_vid_ = other.galutinis_vid_;
         galutinis_med_ = other.galutinis_med_;
+    }
+    return *this;
+}
+
+Studentas::Studentas(Studentas&& other) noexcept
+    : Zmogus(std::move(other)),
+      paz_(std::move(other.paz_)),
+      egzaminas_(other.egzaminas_),
+      galutinis_vid_(other.galutinis_vid_),
+      galutinis_med_(other.galutinis_med_) {
+    other.egzaminas_ = 0;
+    other.galutinis_vid_ = 0.0;
+    other.galutinis_med_ = 0.0;
+      }
+
+Studentas& Studentas::operator=(Studentas&& other) noexcept {
+    if (this != &other) {
+        Zmogus::operator=(std::move(other));
+        paz_ = std::move(other.paz_);
+        egzaminas_ = other.egzaminas_;
+        galutinis_vid_ = other.galutinis_vid_;
+        galutinis_med_ = other.galutinis_med_;
+
+        other.egzaminas_ = 0;
+        other.galutinis_vid_ = 0.0;
+        other.galutinis_med_ = 0.0;
     }
     return *this;
 }

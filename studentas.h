@@ -104,11 +104,15 @@ public:
     Studentas(const Studentas& other);
 
     /**
-     * @brief Priskyrimo operatorius.
+     * @brief Kopijavimo riskyrimo operatorius.
      * @param other Priskiriamas Studentas objektas.
      * @return Nuoroda į objektą.
      */
     Studentas& operator=(const Studentas& other);
+
+    Studentas(Studentas&& other) noexcept;
+
+    Studentas& operator=(Studentas&& other) noexcept;
 
     /**
      * @brief Grąžina namų darbų pažymių sąrašą.
