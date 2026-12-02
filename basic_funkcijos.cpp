@@ -82,7 +82,7 @@ bool failas_egzistuoja(const std::string &failoPavadinimas){
     return f.is_open();
 }
 
-double vidurkis(const std::vector<int> paz){
+double vidurkis(const std::vector<int>& paz){
     if (paz.empty()){
         return 0.0;
     }
@@ -90,7 +90,7 @@ double vidurkis(const std::vector<int> paz){
     return suma / paz.size();
 }
 
-double mediana(const std::vector<int> paz) {
+double mediana(const std::vector<int>& paz) {
     if (paz.empty()) return 0.0;
 
     std::vector<int> v(paz.begin(), paz.end());
@@ -125,6 +125,14 @@ void demonstracija(){
     s3 = s1;
     std::cout << "\nPriskirtas studentas3 per operator=:\n" << s3 << "\n";
 
+    Studentas s4(std::move(s2));
+    std::cout << "\nSukurtas studentas4 naudojant move konstruktorių:\n" << s4 << "\n";
+    std::cout << "s2 pažymių kiekis po perkėlimo: " << s2.paz().size() << ", egzaminas: " << s2.egz() << "\n";
+
+    s3 = std::move(s4);
+    std::cout << "\nPriskirtas studentas3 naudojant move operator=:\n" << s3 << "\n";
+    std::cout << "s4 pažymių kiekis po perkėlimo: " << s4.paz().size() << ", egzaminas: " << s4.egz() << "\n";
+    
     s1.zmogus_info();
 }
 

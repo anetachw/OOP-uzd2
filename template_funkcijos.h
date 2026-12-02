@@ -88,7 +88,7 @@ void rankine_ivestis(T &grupe){
         }
         
         tempStudentas.galBalas();
-        grupe.push_back(tempStudentas);
+        grupe.push_back(std::move(tempStudentas));
         std::cout << "Objekto adresas atmintyje: " << &(grupe.back()) << '\n'; 
     }
 }
@@ -117,7 +117,7 @@ void automatine_ivestis(T &grupe, std::mt19937 &mt){
         generuoti_paz(tempStudentas, nd_kiekis, mt);
 
         tempStudentas.galBalas();
-        grupe.push_back(tempStudentas);
+        grupe.push_back(std::move(tempStudentas));
     }
 
 }
@@ -142,7 +142,7 @@ void nuskaityti_faila(T &grupe, const std::string failoPavadinimas){
 
     Studentas tempStudentas; 
     while(f >> tempStudentas){
-        grupe.push_back(tempStudentas);
+        grupe.push_back(std::move(tempStudentas));
     }
 
     f.close();
