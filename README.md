@@ -1,69 +1,77 @@
-# Studentų valdymo sistema C++ 
+# **Studentų valdymo sistema C++**
 
 ### Įdiegimo instrukcija
 
 Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.10) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:
 
 - **Windows:**
-  `winget install WinLibs.MinGW`
+```
+  winget install WinLibs.MinGW`
+  ```
 
 - **Linux:**
-  `sudo apt update`
-  `sudo apt install clang`
+```
+  sudo apt update
+  sudo apt install clang
+  ```
 
 - **macOS:**
-  `xcode-select --install`
+```
+  xcode-select --install
+```  
 
 Jei neturite CMake, teminale atlikite šiuos žingsnius:
 - **Windows:**
-  `winget install Kitware.CMake`
+```
+  winget install Kitware.CMake
+```
 
 - **Linux:**
-  `sudo apt update`
-  `sudo apt install cmake`
+```
+  sudo apt update
+  sudo apt install cmake
+```
 
 - **macOS:**
-  `brew install cmake`
+```
+  brew install cmake
+```
 
-Kad įsitikinti ar jūsų Cmake yra atinkamos versijos terminale įrašykite:
-`cmake --version`
+Kad įsitikinti ar jūsų Cmake yra atinkamos versijos terminale įrašykite:  `cmake --version`  
 
-<br>
-
- Sėkmingai įdegus kompilatorių ir CMake galite pereiti prie programos paleidimo. Terminale atlikite tolimesnius žingsnius:
+Sėkmingai įdegus kompilatorių ir CMake galite pereiti prie programos paleidimo. Terminale atlikite tolimesnius žingsnius:
 1. **Pereikite į atsiųsto projekto aplanką:**
 ```
     cd Path/To/StudentuValdymoSistema
 ```
-
 2. **Sukurkite ir atidarykite laikinąją direktoriją:**
 ```
     mkdir build
     cd build
 ```
-
 3. **Sugeneruokite projekto failus per CMake (naudojant Release režimą):**
 ```
     cmake -DCMAKE_BUILD_TYPE=Release ..
 ```
-
 4. **Sukompiliuokite projektą:**
 ```
     cmake --build .
 ```
-
 5. **Paleiskite sugeneruotą programą:**
-    - **Linux / macOS sistemose:** `./studentu_programa`
-    - **Windows sistemoje:** `studentu_programa.exe`
+    - **Linux / macOS sistemose:** ```./studentu_programa```
+    - **Windows sistemoje:** ```studentu_programa.exe```  
 
 ---
+
 ### Naudojimosi instrukcija
 
 Paleidus programą, terminale bus pateikiamas interaktyvus meniu. Programos eiga:
 
-1. **Konteinerio pasirinkimas:** Programos pradžioje jūsų paprašys pasirinkti duomenų konteinerio tipą:
-    - Pasirinkimas **`1`** – aktyvuoja `std::vector` paremtą studentų valdymo logiką.
-    - Pasirinkimas **`2`** – aktyvuoja `std::list` paremtą studentų valdymo logiką.
+1. **Konteinerio pasirinkimas:** 
+  Programos pradžioje jūsų paprašys pasirinkti duomenų konteinerio tipą:
+
+    - **Pasirinkimas `1`** – aktyvuoja `std::vector` paremtą studentų valdymo logiką.
+    - **Pasirinkimas `2`** – aktyvuoja `std::list` paremtą studentų valdymo logiką.
     
 2. **Pagrindinio meniu veiksmai:**
     - **`1`** – Įvesti studentų duomenis rankiniu būdu (įvedant vardą, pavardę, namų darbų ir egzamino pažymius).

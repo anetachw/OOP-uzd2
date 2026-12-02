@@ -15,7 +15,7 @@ var searchData=
   ['v1_202_20rezultatai_3a_12',['v1.2 rezultatai:',['../index.html#autotoc_md49',1,'']]],
   ['v1_205_13',['Versija v1.5',['../index.html#autotoc_md28',1,'']]],
   ['v1_205_20rezultatai_3a_14',['v1.5 rezultatai:',['../index.html#autotoc_md51',1,'']]],
-  ['valdymo_20sistema_20c_15',['Studentų valdymo sistema C++',['../index.html',1,'']]],
+  ['valdymo_20sistema_20c_15',['&lt;b&gt;Studentų valdymo sistema C++&lt;/b&gt;',['../index.html',1,'']]],
   ['vardas_16',['vardas',['../class_zmogus.html#a03de7738fc8f68275e401a3b96954cf0',1,'Zmogus']]],
   ['vardas_5f_17',['vardas_',['../class_zmogus.html#a80e72cd553492344884a264a72ce33d2',1,'Zmogus']]],
   ['vector_5ffunkcijos_2eh_18',['vector_funkcijos.h',['../vector__funkcijos_8h.html',1,'']]],

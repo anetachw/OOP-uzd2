@@ -25,7 +25,7 @@
 var NAVTREE =
 [
   [ "Studentu valdymo sistema", "index.html", [
-    [ "Studentų valdymo sistema C++", "index.html", null ],
+    [ "<b>Studentų valdymo sistema C++</b>", "index.html", null ],
     [ "Klasės", "annotated.html", [
       [ "Klasės", "annotated.html", "annotated_dup" ],
       [ "Klasės Indeksas", "classes.html", null ],

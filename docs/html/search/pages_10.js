@@ -15,7 +15,7 @@ var searchData=
   ['v1_202_20rezultatai_3a_12',['v1.2 rezultatai:',['../index.html#autotoc_md49',1,'']]],
   ['v1_205_13',['Versija v1.5',['../index.html#autotoc_md28',1,'']]],
   ['v1_205_20rezultatai_3a_14',['v1.5 rezultatai:',['../index.html#autotoc_md51',1,'']]],
-  ['valdymo_20sistema_20c_15',['Studentų valdymo sistema C++',['../index.html',1,'']]],
+  ['valdymo_20sistema_20c_15',['&lt;b&gt;Studentų valdymo sistema C++&lt;/b&gt;',['../index.html',1,'']]],
   ['veikimas_16',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]],
   ['versija_20v0_201_20pradinė_20realizacija_17',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
   ['versija_20v0_202_18',['Versija v0.2',['../index.html#autotoc_md8',1,'']]],

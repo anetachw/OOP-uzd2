@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Studentų valdymo sistema C++ </div></div>
+  <div class="headertitle"><div class="title"><b>Studentų valdymo sistema C++</b> </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__2_users_2aneta_2_documents_2_v_u_2_c_09_09_2_o_o_p-uzd2_2_r_e_a_d_m_e"></a></p>
@@ -116,17 +116,24 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 Įdiegimo instrukcija</h2>
 <p>Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.10) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:</p>
 <ul>
-<li><b>Windows:</b> <span class="tt">winget install WinLibs.MinGW</span></li>
-<li><b>Linux:</b> <span class="tt">sudo apt update</span> <span class="tt">sudo apt install clang</span></li>
-<li><b>macOS:</b> <span class="tt">xcode-select --install</span></li>
+<li><b>Windows:</b> <div class="fragment"><div class="line">winget install WinLibs.MinGW`</div>
+</div><!-- fragment --></li>
+<li><b>Linux:</b> <div class="fragment"><div class="line">sudo apt update</div>
+<div class="line">sudo apt install clang</div>
+</div><!-- fragment --></li>
+<li><b>macOS:</b> <div class="fragment"><div class="line">xcode-select --install</div>
+</div><!-- fragment --></li>
 </ul>
 <p>Jei neturite CMake, teminale atlikite šiuos žingsnius:</p><ul>
-<li><b>Windows:</b> <span class="tt">winget install Kitware.CMake</span></li>
-<li><b>Linux:</b> <span class="tt">sudo apt update</span> <span class="tt">sudo apt install cmake</span></li>
-<li><b>macOS:</b> <span class="tt">brew install cmake</span></li>
+<li><b>Windows:</b> <div class="fragment"><div class="line">winget install Kitware.CMake</div>
+</div><!-- fragment --></li>
+<li><b>Linux:</b> <div class="fragment"><div class="line">sudo apt update</div>
+<div class="line">sudo apt install cmake</div>
+</div><!-- fragment --></li>
+<li><b>macOS:</b> <div class="fragment"><div class="line">brew install cmake</div>
+</div><!-- fragment --></li>
 </ul>
-<p>Kad įsitikinti ar jūsų Cmake yra atinkamos versijos terminale įrašykite: <span class="tt">cmake --version</span></p>
-<p><br  />
+<p>Kad įsitikinti ar jūsų Cmake yra atinkamos versijos terminale įrašykite: <span class="tt">cmake --version</span> <br  />
 </p>
 <p>Sėkmingai įdegus kompilatorių ir CMake galite pereiti prie programos paleidimo. Terminale atlikite tolimesnius žingsnius:</p><ol type="1">
 <li><b>Pereikite į atsiųsto projekto aplanką:</b> <div class="fragment"><div class="line">cd Path/To/StudentuValdymoSistema</div>
@@ -140,20 +147,19 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div><!-- fragment --></li>
 <li><b>Paleiskite sugeneruotą programą:</b><ul>
 <li>**Linux / macOS sistemose:** <span class="tt">./studentu_programa</span></li>
-<li>**Windows sistemoje:** <span class="tt">studentu_programa.exe</span></li>
+<li>**Windows sistemoje:** <span class="tt">studentu_programa.exe</span> <br  />
+</li>
 </ul>
 </li>
 </ol>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
 Naudojimosi instrukcija</h2>
 <p>Paleidus programą, terminale bus pateikiamas interaktyvus meniu. Programos eiga:</p>
 <ol type="1">
-<li><b>Konteinerio pasirinkimas:** Programos pradžioje jūsų paprašys pasirinkti duomenų konteinerio tipą:<ul>
-<li>Pasirinkimas </li>
-</ul>
-</b><span class="tt">1</span>** – aktyvuoja <span class="tt">std::vector</span> paremtą studentų valdymo logiką.<ul>
-<li>Pasirinkimas **<span class="tt">2</span>** – aktyvuoja <span class="tt">std::list</span> paremtą studentų valdymo logiką.</li>
+<li>**Konteinerio pasirinkimas:**  Programos pradžioje jūsų paprašys pasirinkti duomenų konteinerio tipą:<ul>
+<li>**Pasirinkimas <span class="tt">1</span>** – aktyvuoja <span class="tt">std::vector</span> paremtą studentų valdymo logiką.</li>
+<li>**Pasirinkimas <span class="tt">2</span>** – aktyvuoja <span class="tt">std::list</span> paremtą studentų valdymo logiką.</li>
 </ul>
 </li>
 <li><b>Pagrindinio meniu veiksmai:</b><ul>
@@ -196,7 +202,7 @@ Pagrindinės funkcijos:</h3>
 <hr  />
 <h2 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
 Versija v0.2</h2>
-<p>Šioje versijoje pagrindinis dėmesys skirtas sistemos spartai, efektyviam atminties valdymui ir didelių duomenų kiekių apdorojimui. Papildomai projektas išskaidytas į atskirus antraštinius (<a class="el" href="studentas_8h.html" title="Abstrakčios Zmogus ir išvestinės Studentas klasių beio jų metodų aprašymas.">studentas.h</a>, funkcijos.h) ir realizacijos (funkcijos.cpp, mainproject.cpp) failus. </p>
+<p>Šioje versijoje pagrindinis dėmesys skirtas sistemos spartai, efektyviam atminties valdymui ir didelių duomenų kiekių apdorojimui. Papildomai projektas išskaidytas į atskirus antraštinius (<a class="el" href="studentas_8h.html" title="Abstrakti Zmogus ir išvestinė Studentas klasės bei jų metodai.">studentas.h</a>, funkcijos.h) ir realizacijos (funkcijos.cpp, mainproject.cpp) failus. </p>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md9"></a>
 Naujos funkcijos:</h3>
 <ul>
