@@ -98,20 +98,29 @@ public:
     ~Studentas() override;
 
     /**
-     * @brief Kopijavimo konstruktorius.
+     * @brief Copy konstruktorius.
      * @param other Kopijuojamas Studentas objektas.
      */
     Studentas(const Studentas& other);
 
     /**
-     * @brief Kopijavimo riskyrimo operatorius.
+     * @brief Copy assigment operatorius.
      * @param other Priskiriamas Studentas objektas.
      * @return Nuoroda į objektą.
      */
     Studentas& operator=(const Studentas& other);
 
+     /**
+     * @brief Move konstruktorius.
+     * @param other Perkeliamas Studentas objektas.
+     */
     Studentas(Studentas&& other) noexcept;
 
+     /**
+     * @brief Move assigment operatorius.
+     * @param other Perkeliamas Studentas objektas.
+     * @return Nuoroda į objektą.
+     */
     Studentas& operator=(Studentas&& other) noexcept;
 
     /**
