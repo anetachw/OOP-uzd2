@@ -2,18 +2,18 @@
 
 ### Įdiegimo instrukcija
 
-Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.10) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:
+Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.15) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:
 
 - **Windows:**
 ```
-  winget install WinLibs.MinGW`
-  ```
+  winget install BrechtSanders.WinLibs.POSIX.UCRT
+```
 
 - **Linux:**
 ```
   sudo apt update
   sudo apt install clang
-  ```
+```
 
 - **macOS:**
 ```
@@ -50,8 +50,13 @@ Sėkmingai įdegus kompilatorių ir CMake galite pereiti prie programos paleidim
     cd build
 ```
 3. **Sugeneruokite projekto failus per CMake (naudojant Release režimą):**
+- **macOS:**
 ```
     cmake -DCMAKE_BUILD_TYPE=Release ..
+```
+- **Windows:**
+```
+    cmake -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release ..
 ```
 4. **Sukompiliuokite projektą:**
 ```
@@ -59,7 +64,7 @@ Sėkmingai įdegus kompilatorių ir CMake galite pereiti prie programos paleidim
 ```
 5. **Paleiskite sugeneruotą programą:**
     - **Linux / macOS sistemose:** ```./studentu_programa```
-    - **Windows sistemoje:** ```studentu_programa.exe```  
+    - **Windows sistemoje:** ```.\studentu_programa.exe```  
 
 ---
 
