@@ -413,4 +413,12 @@ Rezultatai rodo, kad daugiausia laiko prireikia duomenų nuskaitymui. Dabartinė
 **std::vector -O3**
 |failas|skaitymas|rūšiavimas|dalijimas|rašymas (kietiakai)|rašymas (vargšiukai)|bendras laikas|
 |---|---|---|---|---|---|---|
+|stud1000.txt|0.003441s|0.000193s|0.000013s|0.001214s|0.000853s|0.005714s|
+|stud10000.txt|0.014519s|0.000983s|0.000061s|0.004201s|0.002736s|0.022498s|
+|stud100000.txt|0.098733s|0.007518s|0.000527s|0.031397s|0.022587s|0.160762s|
+|stud1000000.txt|0.991592s|0.073604s|0.006300s|0.328529s|0.225100s|1.625124s|
+|stud10000000.txt|10.088468s|0.841347s|0.125651s|3.193424s|2.307599s|16.556488s|
 
+<img width="256" height="407" alt="image" src="https://github.com/user-attachments/assets/878868e5-18f3-4d0b-a77c-b7120543d2ba" />
+
+Pritaikius Rule of Five perkelimo metodus išvengiame bereikelingo duomenų kopijavimo, dėl to spartos analizės rezultatai pagerėjo. Lyginant su versija v1.5 10mln. studentų duomenų analizės bendras laikas sumažėjo nuo 17.480256s iki 16.556488s.
