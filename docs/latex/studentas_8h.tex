@@ -1,0 +1,141 @@
+\doxysection{C:/\+\+Users/\+\+Aneta/\+\+Desktop/\+\+C++/\+\+OOP-\/uzd2/\+studentas.h File Reference}
+\hypertarget{studentas_8h}{}\label{studentas_8h}\index{C:/Users/Aneta/Desktop/C++/OOP-\/uzd2/studentas.h@{C:/Users/Aneta/Desktop/C++/OOP-\/uzd2/studentas.h}}
+
+
+Abstrakti \doxylink{class_zmogus}{Zmogus} ir išvestinė \doxylink{class_studentas}{Studentas} klasės bei jų metodai.  
+
+
+{\ttfamily \+\#include $<$string$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$utility$>$}\newline
+\doxysubsubsection*{Classes}
+\begin{DoxyCompactItemize}
+\item 
+class \doxymbox{\hyperlink{class_zmogus}{Zmogus}}
+\begin{DoxyCompactList}\small\item\em Abstrakti \doxylink{class_zmogus}{Zmogus} klasė, sauganti vardą ir pavardę. \end{DoxyCompactList}\item 
+class \doxymbox{\hyperlink{class_studentas}{Studentas}}
+\begin{DoxyCompactList}\small\item\em Išvestinė \doxylink{class_studentas}{Studentas} klasė, paveldinti \doxylink{class_zmogus}{Zmogus} ir sauganti pažymius bei galutinius balus. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std::\+istream \& \doxymbox{\hyperlink{studentas_8h_ac63003b577b137ac6ad5b1fb176bd59a}{operator$>$$>$}} (std::\+istream \&is, \doxymbox{\hyperlink{class_studentas}{Studentas}} \&s)
+\begin{DoxyCompactList}\small\item\em Įvesties operatorius \doxylink{class_studentas}{Studentas} objektui nuskaityti. \end{DoxyCompactList}\item 
+std::\+ostream \& \doxymbox{\hyperlink{studentas_8h_a4062cbd3f4c44fac2063e38cfa00a8cf}{operator$<$$<$}} (std::\+ostream \&os, const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&s)
+\begin{DoxyCompactList}\small\item\em Išvesties operatorius \doxylink{class_studentas}{Studentas} objektui išvesti. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{studentas_8h_aedb7cc2e46a7ec8d5d9259df7fee6cba}{compare\+VP}} (const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&a, const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&b)
+\begin{DoxyCompactList}\small\item\em Palygina du studentus pagal vardą ir pavardę. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{studentas_8h_abdc66a535629912f0a6cbee53608d833}{compare\+Egzaminas}} (const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&a, const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&b)
+\begin{DoxyCompactList}\small\item\em Palygina du studentus pagal egzamino pažymį. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{studentas_8h_a121a5490de05ae4269fdb5c63a830a46}{compare\+Gal\+Balas}} (const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&a, const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&b)
+\begin{DoxyCompactList}\small\item\em Palygina du studentus pagal galutinį balą. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Abstrakti \doxylink{class_zmogus}{Zmogus} ir išvestinė \doxylink{class_studentas}{Studentas} klasės bei jų metodai. 
+
+
+
+\label{studentas_8h_doc-func-members}
+\Hypertarget{studentas_8h_doc-func-members}
+\doxysubsection{Function Documentation}
+\Hypertarget{studentas_8h_abdc66a535629912f0a6cbee53608d833}\index{studentas.h@{studentas.h}!compareEgzaminas@{compareEgzaminas}}
+\index{compareEgzaminas@{compareEgzaminas}!studentas.h@{studentas.h}}
+\doxysubsubsection{\texorpdfstring{compareEgzaminas()}{compareEgzaminas()}}
+{\footnotesize\ttfamily \label{studentas_8h_abdc66a535629912f0a6cbee53608d833} 
+bool compare\+Egzaminas (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{a}{, }\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Palygina du studentus pagal egzamino pažymį. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Pirmas studentas. \\
+\hline
+{\em b} & Antras studentas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true, jei a egzamino pažymys mažesnis nei b. 
+\end{DoxyReturn}
+\Hypertarget{studentas_8h_a121a5490de05ae4269fdb5c63a830a46}\index{studentas.h@{studentas.h}!compareGalBalas@{compareGalBalas}}
+\index{compareGalBalas@{compareGalBalas}!studentas.h@{studentas.h}}
+\doxysubsubsection{\texorpdfstring{compareGalBalas()}{compareGalBalas()}}
+{\footnotesize\ttfamily \label{studentas_8h_a121a5490de05ae4269fdb5c63a830a46} 
+bool compare\+Gal\+Balas (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{a}{, }\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Palygina du studentus pagal galutinį balą. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Pirmas studentas. \\
+\hline
+{\em b} & Antras studentas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true, jei a galutinis balas mažesnis nei b. 
+\end{DoxyReturn}
+\Hypertarget{studentas_8h_aedb7cc2e46a7ec8d5d9259df7fee6cba}\index{studentas.h@{studentas.h}!compareVP@{compareVP}}
+\index{compareVP@{compareVP}!studentas.h@{studentas.h}}
+\doxysubsubsection{\texorpdfstring{compareVP()}{compareVP()}}
+{\footnotesize\ttfamily \label{studentas_8h_aedb7cc2e46a7ec8d5d9259df7fee6cba} 
+bool compare\+VP (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{a}{, }\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{b}{}\end{DoxyParamCaption})}
+
+
+
+Palygina du studentus pagal vardą ir pavardę. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em a} & Pirmas studentas. \\
+\hline
+{\em b} & Antras studentas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+true, jei a eina prieš b. 
+\end{DoxyReturn}
+\Hypertarget{studentas_8h_a4062cbd3f4c44fac2063e38cfa00a8cf}\index{studentas.h@{studentas.h}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!studentas.h@{studentas.h}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$()}{operator<<()}}
+{\footnotesize\ttfamily \label{studentas_8h_a4062cbd3f4c44fac2063e38cfa00a8cf} 
+std::\+ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{os}{, }\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{s}{}\end{DoxyParamCaption})}
+
+
+
+Išvesties operatorius \doxylink{class_studentas}{Studentas} objektui išvesti. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em os} & Išvesties srautas. \\
+\hline
+{\em s} & \doxylink{class_studentas}{Studentas} objektas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Išvesties srautas. 
+\end{DoxyReturn}
+\Hypertarget{studentas_8h_ac63003b577b137ac6ad5b1fb176bd59a}\index{studentas.h@{studentas.h}!operator$>$$>$@{operator$>$$>$}}
+\index{operator$>$$>$@{operator$>$$>$}!studentas.h@{studentas.h}}
+\doxysubsubsection{\texorpdfstring{operator$>$$>$()}{operator>>()}}
+{\footnotesize\ttfamily \label{studentas_8h_ac63003b577b137ac6ad5b1fb176bd59a} 
+std::\+istream \& operator$>$$>$ (\begin{DoxyParamCaption}\item[{std::\+istream \&}]{is}{, }\item[{\doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{s}{}\end{DoxyParamCaption})}
+
+
+
+Įvesties operatorius \doxylink{class_studentas}{Studentas} objektui nuskaityti. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em is} & Įvesties srautas. \\
+\hline
+{\em s} & \doxylink{class_studentas}{Studentas} objektas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Įvesties srautas. 
+\end{DoxyReturn}

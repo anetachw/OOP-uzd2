@@ -23,17 +23,17 @@
  @licend  The above is the entire license notice for the JavaScript code in this file
 */
 var menudata={children:[
-{text:"Pagrindinis Puslapis",url:"index.html"},
-{text:"Klasės",url:"annotated.html",children:[
-{text:"Klasės",url:"annotated.html"},
-{text:"Klasės Indeksas",url:"classes.html"},
-{text:"Klasių hierarchija",url:"hierarchy.html"},
-{text:"Klasių Nariai",url:"functions.html",children:[
-{text:"Visi",url:"functions.html"},
-{text:"Funkcijos",url:"functions_func.html"},
-{text:"Kintamieji",url:"functions_vars.html"}]}]},
-{text:"Failai",url:"files.html",children:[
-{text:"Failai",url:"files.html"},
-{text:"Failų Nariai",url:"globals.html",children:[
-{text:"Visi",url:"globals.html"},
-{text:"Funkcijos",url:"globals_func.html"}]}]}]}
+{text:"Main Page",url:"index.html"},
+{text:"Classes",url:"annotated.html",children:[
+{text:"Class List",url:"annotated.html"},
+{text:"Class Index",url:"classes.html"},
+{text:"Class Hierarchy",url:"hierarchy.html"},
+{text:"Class Members",url:"functions.html",children:[
+{text:"All",url:"functions.html"},
+{text:"Functions",url:"functions_func.html"},
+{text:"Variables",url:"functions_vars.html"}]}]},
+{text:"Files",url:"files.html",children:[
+{text:"File List",url:"files.html"},
+{text:"File Members",url:"globals.html",children:[
+{text:"All",url:"globals.html"},
+{text:"Functions",url:"globals_func.html"}]}]}]}

@@ -1,0 +1,77 @@
+\doxysection{C:/\+\+Users/\+\+Aneta/\+\+Desktop/\+\+C++/\+\+OOP-\/uzd2/\+template\+\_\+funkcijos.h File Reference}
+\hypertarget{template__funkcijos_8h}{}\label{template__funkcijos_8h}\index{C:/Users/Aneta/Desktop/C++/OOP-\/uzd2/template\_funkcijos.h@{C:/Users/Aneta/Desktop/C++/OOP-\/uzd2/template\_funkcijos.h}}
+
+
+Pagrindinės programos šabloninės funkcijos.  
+
+
+{\ttfamily \+\#include "{}studentas.\+h"{}}\newline
+{\ttfamily \+\#include "{}basic\+\_\+funkcijos.\+h"{}}\newline
+{\ttfamily \+\#include $<$string$>$}\newline
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$iomanip$>$}\newline
+{\ttfamily \+\#include $<$fstream$>$}\newline
+{\ttfamily \+\#include $<$random$>$}\newline
+{\ttfamily \+\#include $<$list$>$}\newline
+{\ttfamily \+\#include $<$chrono$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+{\ttfamily \+\#include $<$array$>$}\newline
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{template__funkcijos_8h_a5e74c779621d26b8c791c0e3cee0ebe5}\label{template__funkcijos_8h_a5e74c779621d26b8c791c0e3cee0ebe5} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries reserve\+\_\+vietos} (std::\+vector$<$ T $>$ \&grupe, int kiekis)
+\item 
+\Hypertarget{template__funkcijos_8h_a66f8793b41602df18945c5a8eb76d21c}\label{template__funkcijos_8h_a66f8793b41602df18945c5a8eb76d21c} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries reserve\+\_\+vietos} (std::\+list$<$ T $>$ \&grupe, int kiekis)
+\item 
+\Hypertarget{template__funkcijos_8h_af84c2b4b1d940d7af8f611f3b371408e}\label{template__funkcijos_8h_af84c2b4b1d940d7af8f611f3b371408e} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries rankine\+\_\+ivestis} (T \&grupe)
+\item 
+\Hypertarget{template__funkcijos_8h_aaf7d1a0a9724a1fc959c230ef9796cf5}\label{template__funkcijos_8h_aaf7d1a0a9724a1fc959c230ef9796cf5} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries generuoti\+\_\+paz} (T \&A, int count, std::\+mt19937 \&mt)
+\item 
+\Hypertarget{template__funkcijos_8h_adf6c7f5608b8d928c337a0842f0fef14}\label{template__funkcijos_8h_adf6c7f5608b8d928c337a0842f0fef14} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries automatine\+\_\+ivestis} (T \&grupe, std::\+mt19937 \&mt)
+\item 
+\Hypertarget{template__funkcijos_8h_a82062094278c513b3929a37f9defde46}\label{template__funkcijos_8h_a82062094278c513b3929a37f9defde46} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries nuskaityti\+\_\+faila} (T \&grupe, const std::\+string failo\+Pavadinimas)
+\item 
+\Hypertarget{template__funkcijos_8h_a2de5286c685264d07a9adb25d89b7d57}\label{template__funkcijos_8h_a2de5286c685264d07a9adb25d89b7d57} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries rodyti\+\_\+lentele} (const T \&grupe)
+\item 
+\Hypertarget{template__funkcijos_8h_a1d77dcdbfeaec20fdddda09e7128062c}\label{template__funkcijos_8h_a1d77dcdbfeaec20fdddda09e7128062c} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries rodyti\+\_\+rezultatus} (const T \&grupe)
+\item 
+\Hypertarget{template__funkcijos_8h_a87bbbbceca90b4cb02f18499d7e5b633}\label{template__funkcijos_8h_a87bbbbceca90b4cb02f18499d7e5b633} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries rasyti\+\_\+i\+\_\+faila} (const T \&grupe, std::\+string failo\+Pavadinimas)
+\item 
+\Hypertarget{template__funkcijos_8h_a9026e024c6673d1bf675e5398bec957a}\label{template__funkcijos_8h_a9026e024c6673d1bf675e5398bec957a} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries rusiavimo\+\_\+meniu} (T \&grupe)
+\item 
+\Hypertarget{template__funkcijos_8h_a11abce5f904e13fabb3c295fca68e900}\label{template__funkcijos_8h_a11abce5f904e13fabb3c295fca68e900} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries spartos\+\_\+analize} (T \&grupe, T \&kietiakai, T \&vargsiukai, const std::\+string failo\+Pavadinimas, int kartojimai=3)
+\item 
+\Hypertarget{template__funkcijos_8h_a95c2dbf74d0b5e28c8493772b42e8b6c}\label{template__funkcijos_8h_a95c2dbf74d0b5e28c8493772b42e8b6c} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries dalijimo\+\_\+analize} (T \&grupe, T \&kietiakai, T \&vargsiukai, const std::\+string failo\+Pavadinimas, int kartojimai=3)
+\item 
+\Hypertarget{template__funkcijos_8h_a12fcf7c9103d97be57930e99957930dc}\label{template__funkcijos_8h_a12fcf7c9103d97be57930e99957930dc} 
+{\footnotesize template$<$typename T$>$ }\\void {\bfseries paleisti\+\_\+programa} (std::\+mt19937 \&mt)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Variables}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{template__funkcijos_8h_a088f7cac917fb94c3ce3b83aa3adebbf}\label{template__funkcijos_8h_a088f7cac917fb94c3ce3b83aa3adebbf} 
+const int {\bfseries failu\+\_\+kiekis} = 5
+\item 
+\Hypertarget{template__funkcijos_8h_a696a2dfb4e0820d84033715b76a1f215}\label{template__funkcijos_8h_a696a2dfb4e0820d84033715b76a1f215} 
+const std::\+array$<$ int, failu\+\_\+kiekis $>$ {\bfseries failu\+\_\+dydziai} = \{1000, 10000, 100000, 1000000, 10000000\}
+\item 
+\Hypertarget{template__funkcijos_8h_ab2bfc4f54ef128ed84c3cca6cd2b5cb1}\label{template__funkcijos_8h_ab2bfc4f54ef128ed84c3cca6cd2b5cb1} 
+const std::\+array$<$ std::\+string, failu\+\_\+kiekis $>$ {\bfseries failai} = \{"{}stud1000.\+txt"{}, "{}stud10000.\+txt"{}, "{}stud100000.\+txt"{}, "{}stud1000000.\+txt"{}, "{}stud10000000.\+txt"{}\}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Pagrindinės programos šabloninės funkcijos. 
+

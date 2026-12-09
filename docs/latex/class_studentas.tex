@@ -1,0 +1,294 @@
+\doxysection{Studentas Class Reference}
+\hypertarget{class_studentas}{}\label{class_studentas}\index{Studentas@{Studentas}}
+
+
+Išvestinė \doxylink{class_studentas}{Studentas} klasė, paveldinti \doxylink{class_zmogus}{Zmogus} ir sauganti pažymius bei galutinius balus.  
+
+
+
+
+{\ttfamily \+\#include $<$studentas.\+h$>$}
+
+Inheritance diagram for Studentas:\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=2.000000cm]{class_studentas}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{class_studentas_ab459e995e8c9b24cdc9aec5b09a66539}\label{class_studentas_ab459e995e8c9b24cdc9aec5b09a66539} 
+{\bfseries Studentas} ()
+\begin{DoxyCompactList}\small\item\em Numatytasis konstruktorius, inicializuojantis egzaminą ir balus nuliais. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_studentas_a00d6db6706f5e4182d3677ea4e90de61}{Studentas}} (std::\+istream \&is)
+\begin{DoxyCompactList}\small\item\em Sukuria \doxylink{class_studentas}{Studentas} objektą nuskaitant duomenis iš įvesties srauto. \end{DoxyCompactList}\item 
+\Hypertarget{class_studentas_a1842a8cc1832df3ff02680383f473d98}\label{class_studentas_a1842a8cc1832df3ff02680383f473d98} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Studentas} () override
+\begin{DoxyCompactList}\small\item\em Destruktorius. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_studentas_aef0484fe46cf05746f8ffc0d083fcf3e}{Studentas}} (const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&other)
+\begin{DoxyCompactList}\small\item\em Copy konstruktorius. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_studentas}{Studentas}} \& \doxymbox{\hyperlink{class_studentas_a25bcc531503d3bc490dab4a656e3b8e9}{operator=}} (const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&other)
+\begin{DoxyCompactList}\small\item\em Copy assigment operatorius. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_studentas_a732b15e3745fa8e35ff0002cfc4b73b5}{Studentas}} (\doxymbox{\hyperlink{class_studentas}{Studentas}} \&\&other) noexcept
+\begin{DoxyCompactList}\small\item\em Move konstruktorius. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_studentas}{Studentas}} \& \doxymbox{\hyperlink{class_studentas_a6379482d741209e9a2d902023676fb45}{operator=}} (\doxymbox{\hyperlink{class_studentas}{Studentas}} \&\&other) noexcept
+\begin{DoxyCompactList}\small\item\em Move assigment operatorius. \end{DoxyCompactList}\item 
+const std::\+vector$<$ int $>$ \& \doxymbox{\hyperlink{class_studentas_a971780f8420ace8a66c3a589371cb1ff}{paz}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina namų darbų pažymių sąrašą. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{class_studentas_a5fde327b128bf9763233e09485d5cdaf}{egz}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina egzamino pažymį. \end{DoxyCompactList}\item 
+double \doxymbox{\hyperlink{class_studentas_a1d14d35a6aa1163f188a2aacb7f31db5}{galutinis\+\_\+vid}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina galutinį balą, apskaičiuotą pagal vidurkį. \end{DoxyCompactList}\item 
+double \doxymbox{\hyperlink{class_studentas_a6ad076a3d5afc1ec6eb1151a4af3d14a}{galutinis\+\_\+med}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina galutinį balą, apskaičiuotą pagal medianą. \end{DoxyCompactList}\item 
+std::\+istream \& \doxymbox{\hyperlink{class_studentas_a975844a2893c2c5718cc83fcfc92e5c8}{read\+Student}} (std::\+istream \&)
+\begin{DoxyCompactList}\small\item\em Nuskaito studento duomenis iš įvesties srauto. \end{DoxyCompactList}\item 
+\Hypertarget{class_studentas_aec2debe11decf8a0a302c8a0dc806c31}\label{class_studentas_aec2debe11decf8a0a302c8a0dc806c31} 
+void {\bfseries gal\+Balas} ()
+\begin{DoxyCompactList}\small\item\em Apskaičiuoja ir išsaugo galutinius balus (pagal vidurkį ir medianą). \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_studentas_a76abb2bf394fd6f8dbb0e3b9686580d0}{set\+Pazymis}} (int paz)
+\begin{DoxyCompactList}\small\item\em Nustato naują namų darbų pažymį. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_studentas_af05b2d44e906fc5a92a23b28d7ffda95}{set\+Egzaminas}} (int egz)
+\begin{DoxyCompactList}\small\item\em Nustato egzamino pažymį. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_studentas_ae231aff0460f8bebde7698a165b6fae4}{zmogus\+\_\+info}} () const override
+\begin{DoxyCompactList}\small\item\em Atvaizduoja žmogaus informaciją. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \doxymbox{\hyperlink{class_zmogus}{Zmogus}}}
+\begin{DoxyCompactItemize}
+\item 
+{\bfseries Zmogus} ()=default
+\begin{DoxyCompactList}\small\item\em Numatytasis konstruktorius. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_zmogus_adadfe5845f62fbce03263b7787610d69}{Zmogus}} (std::\+string vardas, std::\+string pavarde)
+\begin{DoxyCompactList}\small\item\em Sukuria \doxylink{class_zmogus}{Zmogus} objektą su nurodytu vardu ir pavarde. \end{DoxyCompactList}\item 
+virtual {\bfseries \texorpdfstring{$\sim$}{\string~}\+Zmogus} ()
+\begin{DoxyCompactList}\small\item\em Virtualus destruktorius. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{class_zmogus_a03de7738fc8f68275e401a3b96954cf0}{vardas}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina žmogaus vardą. \end{DoxyCompactList}\item 
+std::\+string \doxymbox{\hyperlink{class_zmogus_a24b5b4208f386916dc5c1ccf006bdedf}{pavarde}} () const
+\begin{DoxyCompactList}\small\item\em Grąžina žmogaus pavardę. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_zmogus_a1cfb82338adcdbeecccebb8c77b4aaf4}{set\+Vardas}} (const std::\+string \&v)
+\begin{DoxyCompactList}\small\item\em Nustato žmogaus vardą. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_zmogus_a604c508fa587671a7d1df8f0522c63e9}{set\+Pavarde}} (const std::\+string \&p)
+\begin{DoxyCompactList}\small\item\em Nustato žmogaus pavardę. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \doxymbox{\hyperlink{class_zmogus}{Zmogus}}}
+\begin{DoxyCompactItemize}
+\item 
+std::\+string {\bfseries vardas\_}
+\begin{DoxyCompactList}\small\item\em Žmogaus vardas. \end{DoxyCompactList}\item 
+std::\+string {\bfseries pavarde\_}
+\begin{DoxyCompactList}\small\item\em Žmogaus pavardė \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Išvestinė \doxylink{class_studentas}{Studentas} klasė, paveldinti \doxylink{class_zmogus}{Zmogus} ir sauganti pažymius bei galutinius balus. 
+
+\label{class_studentas_doc-constructors}
+\Hypertarget{class_studentas_doc-constructors}
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{class_studentas_a00d6db6706f5e4182d3677ea4e90de61}\index{Studentas@{Studentas}!Studentas@{Studentas}}
+\index{Studentas@{Studentas}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{Studentas()}{Studentas()}\hspace{0.1cm}{\footnotesize\ttfamily [1/3]}}
+{\footnotesize\ttfamily \label{class_studentas_a00d6db6706f5e4182d3677ea4e90de61} 
+Studentas::\+\+Studentas (\begin{DoxyParamCaption}\item[{std::\+istream \&}]{is}{}\end{DoxyParamCaption})}
+
+
+
+Sukuria \doxylink{class_studentas}{Studentas} objektą nuskaitant duomenis iš įvesties srauto. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em is} & Įvesties srautas. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_studentas_aef0484fe46cf05746f8ffc0d083fcf3e}\index{Studentas@{Studentas}!Studentas@{Studentas}}
+\index{Studentas@{Studentas}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{Studentas()}{Studentas()}\hspace{0.1cm}{\footnotesize\ttfamily [2/3]}}
+{\footnotesize\ttfamily \label{class_studentas_aef0484fe46cf05746f8ffc0d083fcf3e} 
+Studentas::\+\+Studentas (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Copy konstruktorius. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Kopijuojamas \doxylink{class_studentas}{Studentas} objektas. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_studentas_a732b15e3745fa8e35ff0002cfc4b73b5}\index{Studentas@{Studentas}!Studentas@{Studentas}}
+\index{Studentas@{Studentas}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{Studentas()}{Studentas()}\hspace{0.1cm}{\footnotesize\ttfamily [3/3]}}
+{\footnotesize\ttfamily \label{class_studentas_a732b15e3745fa8e35ff0002cfc4b73b5} 
+Studentas::\+\+Studentas (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_studentas}{Studentas}} \&\&}]{other}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Move konstruktorius. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Perkeliamas \doxylink{class_studentas}{Studentas} objektas. \\
+\hline
+\end{DoxyParams}
+
+
+\label{class_studentas_doc-func-members}
+\Hypertarget{class_studentas_doc-func-members}
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_studentas_a5fde327b128bf9763233e09485d5cdaf}\index{Studentas@{Studentas}!egz@{egz}}
+\index{egz@{egz}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{egz()}{egz()}}
+{\footnotesize\ttfamily \label{class_studentas_a5fde327b128bf9763233e09485d5cdaf} 
+int Studentas::\+egz (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Grąžina egzamino pažymį. 
+
+\begin{DoxyReturn}{Returns}
+Egzamino pažymys. 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_a6ad076a3d5afc1ec6eb1151a4af3d14a}\index{Studentas@{Studentas}!galutinis\_med@{galutinis\_med}}
+\index{galutinis\_med@{galutinis\_med}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{galutinis\_med()}{galutinis\_med()}}
+{\footnotesize\ttfamily \label{class_studentas_a6ad076a3d5afc1ec6eb1151a4af3d14a} 
+double Studentas::\+galutinis\+\_\+med (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Grąžina galutinį balą, apskaičiuotą pagal medianą. 
+
+\begin{DoxyReturn}{Returns}
+Galutinis balas (mediana). 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_a1d14d35a6aa1163f188a2aacb7f31db5}\index{Studentas@{Studentas}!galutinis\_vid@{galutinis\_vid}}
+\index{galutinis\_vid@{galutinis\_vid}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{galutinis\_vid()}{galutinis\_vid()}}
+{\footnotesize\ttfamily \label{class_studentas_a1d14d35a6aa1163f188a2aacb7f31db5} 
+double Studentas::\+galutinis\+\_\+vid (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Grąžina galutinį balą, apskaičiuotą pagal vidurkį. 
+
+\begin{DoxyReturn}{Returns}
+Galutinis balas (vidurkis). 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_a25bcc531503d3bc490dab4a656e3b8e9}\index{Studentas@{Studentas}!operator=@{operator=}}
+\index{operator=@{operator=}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_studentas_a25bcc531503d3bc490dab4a656e3b8e9} 
+\doxymbox{\hyperlink{class_studentas}{Studentas}} \& Studentas::\+operator= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_studentas}{Studentas}} \&}]{other}{}\end{DoxyParamCaption})}
+
+
+
+Copy assigment operatorius. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Priskiriamas \doxylink{class_studentas}{Studentas} objektas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nuoroda į objektą. 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_a6379482d741209e9a2d902023676fb45}\index{Studentas@{Studentas}!operator=@{operator=}}
+\index{operator=@{operator=}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_studentas_a6379482d741209e9a2d902023676fb45} 
+\doxymbox{\hyperlink{class_studentas}{Studentas}} \& Studentas::\+operator= (\begin{DoxyParamCaption}\item[{\doxymbox{\hyperlink{class_studentas}{Studentas}} \&\&}]{other}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [noexcept]}}
+
+
+
+Move assigment operatorius. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em other} & Perkeliamas \doxylink{class_studentas}{Studentas} objektas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Nuoroda į objektą. 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_a971780f8420ace8a66c3a589371cb1ff}\index{Studentas@{Studentas}!paz@{paz}}
+\index{paz@{paz}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{paz()}{paz()}}
+{\footnotesize\ttfamily \label{class_studentas_a971780f8420ace8a66c3a589371cb1ff} 
+const std::\+vector$<$ int $>$ \& Studentas::\+paz (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Grąžina namų darbų pažymių sąrašą. 
+
+\begin{DoxyReturn}{Returns}
+Nuoroda į pažymių vektorių. 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_a975844a2893c2c5718cc83fcfc92e5c8}\index{Studentas@{Studentas}!readStudent@{readStudent}}
+\index{readStudent@{readStudent}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{readStudent()}{readStudent()}}
+{\footnotesize\ttfamily \label{class_studentas_a975844a2893c2c5718cc83fcfc92e5c8} 
+std::\+istream \& Studentas::\+read\+Student (\begin{DoxyParamCaption}\item[{std::\+istream \&}]{is}{}\end{DoxyParamCaption})}
+
+
+
+Nuskaito studento duomenis iš įvesties srauto. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em is} & Įvesties srautas. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Returns}
+Įvesties srautas po nuskaitymo. 
+\end{DoxyReturn}
+\Hypertarget{class_studentas_af05b2d44e906fc5a92a23b28d7ffda95}\index{Studentas@{Studentas}!setEgzaminas@{setEgzaminas}}
+\index{setEgzaminas@{setEgzaminas}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{setEgzaminas()}{setEgzaminas()}}
+{\footnotesize\ttfamily \label{class_studentas_af05b2d44e906fc5a92a23b28d7ffda95} 
+void Studentas::\+set\+Egzaminas (\begin{DoxyParamCaption}\item[{int}]{egz}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Nustato egzamino pažymį. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em egz} & Egzamino pažymys. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_studentas_a76abb2bf394fd6f8dbb0e3b9686580d0}\index{Studentas@{Studentas}!setPazymis@{setPazymis}}
+\index{setPazymis@{setPazymis}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{setPazymis()}{setPazymis()}}
+{\footnotesize\ttfamily \label{class_studentas_a76abb2bf394fd6f8dbb0e3b9686580d0} 
+void Studentas::\+set\+Pazymis (\begin{DoxyParamCaption}\item[{int}]{paz}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Nustato naują namų darbų pažymį. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em paz} & Pridedamas pažymys. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_studentas_ae231aff0460f8bebde7698a165b6fae4}\index{Studentas@{Studentas}!zmogus\_info@{zmogus\_info}}
+\index{zmogus\_info@{zmogus\_info}!Studentas@{Studentas}}
+\doxysubsubsection{\texorpdfstring{zmogus\_info()}{zmogus\_info()}}
+{\footnotesize\ttfamily \label{class_studentas_ae231aff0460f8bebde7698a165b6fae4} 
+void Studentas::\+zmogus\+\_\+info (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Atvaizduoja žmogaus informaciją. 
+
+
+
+Implements \doxymbox{\hyperlink{class_zmogus_acda2eb940344969ba319a8c96ee86ff9}{Zmogus}}.
+
+
+
+The documentation for this class was generated from the following files:\begin{DoxyCompactItemize}
+\item 
+C:\+/\+\+Users/\+\+Aneta/\+\+Desktop/\+\+C++/\+\+OOP-\/uzd2/\doxymbox{\hyperlink{studentas_8h}{studentas.\+h}}\item 
+C:\+/\+\+Users/\+\+Aneta/\+\+Desktop/\+\+C++/\+\+OOP-\/uzd2/studentas.\+cpp\end{DoxyCompactItemize}

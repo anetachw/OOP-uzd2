@@ -20,11 +20,11 @@ var indexSectionNames =
 
 var indexSectionLabels =
 {
-  0: "Visi",
-  1: "Klasės",
-  2: "Failai",
-  3: "Funkcijos",
-  4: "Kintamieji",
-  5: "Puslapiai"
+  0: "All",
+  1: "Classes",
+  2: "Files",
+  3: "Functions",
+  4: "Variables",
+  5: "Pages"
 };
 

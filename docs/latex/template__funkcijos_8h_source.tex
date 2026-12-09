@@ -1,0 +1,429 @@
+\doxysection{C:/\+\+Users/\+\+Aneta/\+\+Desktop/\+\+C++/\+\+OOP-\/uzd2/\+template\+\_\+funkcijos.h}
+\hypertarget{template__funkcijos_8h_source}{}\label{template__funkcijos_8h_source}\doxymbox{\hyperlink{template__funkcijos_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ }
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#pragma\ once\ }}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{studentas_8h}{studentas.h}}"{}}}
+\DoxyCodeLine{00009\ \textcolor{preprocessor}{\#include\ "{}\doxymbox{\hyperlink{basic__funkcijos_8h}{basic\_funkcijos.h}}"{}}}
+\DoxyCodeLine{00010\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00011\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{00012\ \textcolor{preprocessor}{\#include\ <iomanip>}}
+\DoxyCodeLine{00013\ \textcolor{preprocessor}{\#include\ <fstream>}\ }
+\DoxyCodeLine{00014\ \textcolor{preprocessor}{\#include\ <random>}}
+\DoxyCodeLine{00015\ \textcolor{preprocessor}{\#include\ <list>}}
+\DoxyCodeLine{00016\ \textcolor{preprocessor}{\#include\ <chrono>}}
+\DoxyCodeLine{00017\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00018\ \textcolor{preprocessor}{\#include\ <array>}}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00021\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00022\ \textcolor{keywordtype}{void}\ reserve\_vietos(std::vector<T>\ \&grupe,\ \textcolor{keywordtype}{int}\ kiekis)\{}
+\DoxyCodeLine{00023\ \ \ \ \ grupe.reserve(grupe.size()\ +\ kiekis);}
+\DoxyCodeLine{00024\ \}}
+\DoxyCodeLine{00025\ }
+\DoxyCodeLine{00026\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00027\ \textcolor{keywordtype}{void}\ reserve\_vietos(std::list<T>\ \&grupe,\ \textcolor{keywordtype}{int}\ kiekis)\{}
+\DoxyCodeLine{00028\ \ \ \ \ }
+\DoxyCodeLine{00029\ \}}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00031\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00032\ \textcolor{keywordtype}{void}\ rankine\_ivestis(T\ \&grupe)\{}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordtype}{int}\ stud\_kiekis\ =\ ar\_skaicius(\textcolor{stringliteral}{"{}Įveskite\ studentų\ kiekį:\ "{}},\ 1,\ 30);}
+\DoxyCodeLine{00034\ \ \ \ \ reserve\_vietos(grupe,\ stud\_kiekis);}
+\DoxyCodeLine{00035\ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ j=0;\ j\ <\ stud\_kiekis;\ j++)\{}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_studentas}{Studentas}}\ tempStudentas;}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nStudentas\ Nr.\ "{}}\ <<\ (j+1)\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ std::string\ v,\ p;}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Įveskite\ per\ tarpa\ studento\ vardą\ ir\ pavardę:\ "{}};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ std::cin\ >>\ v\ >>\ p;}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_zmogus_a1cfb82338adcdbeecccebb8c77b4aaf4}{setVardas}}(v);}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_zmogus_a604c508fa587671a7d1df8f0522c63e9}{setPavarde}}(p);}
+\DoxyCodeLine{00044\ }
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ std::cin.ignore(std::numeric\_limits<std::streamsize>::max(),\ \textcolor{charliteral}{'\(\backslash\)n'});}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ std::string\ input1;}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Įveskite\ namų\ darbų\ pažymius\ (spauskite\ ENTER,\ kad\ baigti):\(\backslash\)n"{}};}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ i\ =\ 1;}
+\DoxyCodeLine{00049\ }
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}(\textcolor{keyword}{true})\{}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Įveskite\ \#"{}}\ <<\ i\ <<\ \textcolor{stringliteral}{"{}\ pažymį:\ "{}};}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \ \ \ \ std::getline(std::cin,\ input1);}
+\DoxyCodeLine{00053\ }
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (input1.empty())\ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\ \{}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ paz\ =\ std::stoi(input1);}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (paz\ >=\ 1\ \&\&\ paz\ <=\ 10)\{}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_studentas_a76abb2bf394fd6f8dbb0e3b9686580d0}{setPazymis}}(paz);}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ i++;}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Klaida!\ Pažymis\ turi\ būti\ nuo\ 1\ iki\ 10.\(\backslash\)n"{}};}
+\DoxyCodeLine{00064\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00065\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (...)\{}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Klaida!\ Ivedėte\ ne\ skaičių,\ bandykite\ dar\ karta.\(\backslash\)n"{}};}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00069\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00070\ }
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ std::string\ input2;}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{while}(\textcolor{keyword}{true})\{}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Įveskite\ egzamino\ pažymį:\ "{}};}
+\DoxyCodeLine{00074\ \ \ \ \ \ \ \ \ \ \ \ \ std::getline(std::cin,\ input2);}
+\DoxyCodeLine{00075\ }
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\{}
+\DoxyCodeLine{00077\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ egz\ =\ std::stoi(input2);}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (egz\ >=\ 1\ \&\&\ egz\ <=\ 10)\{}
+\DoxyCodeLine{00079\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_studentas_af05b2d44e906fc5a92a23b28d7ffda95}{setEgzaminas}}(egz);}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Klaida!\ Pažymis\ turi\ būti\ nuo\ 1\ iki\ 10.\(\backslash\)n"{}};}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{catch}\ (...)\ \{}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Klaida!\ Ivedėte\ ne\ skaičių,\ bandykite\ dar\ karta.\(\backslash\)n"{}};}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_studentas_aec2debe11decf8a0a302c8a0dc806c31}{galBalas}}();}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ grupe.push\_back(std::move(tempStudentas));}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Objekto\ adresas\ atmintyje:\ "{}}\ <<\ \&(grupe.back())\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};\ }
+\DoxyCodeLine{00093\ \ \ \ \ \}}
+\DoxyCodeLine{00094\ \}}
+\DoxyCodeLine{00095\ }
+\DoxyCodeLine{00096\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00097\ \textcolor{keywordtype}{void}\ generuoti\_paz(T\ \&A,\ \textcolor{keywordtype}{int}\ count,\ std::mt19937\ \&mt)\{}
+\DoxyCodeLine{00098\ \ \ \ \ std::uniform\_int\_distribution<int>\ dist(1,\ 10);}
+\DoxyCodeLine{00099\ }
+\DoxyCodeLine{00100\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ i\ =\ 1;\ i\ <=\ count;\ i++)\{}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ num\ =\ dist(mt);}
+\DoxyCodeLine{00102\ \ \ \ \ \ \ \ \ A.setPazymis(num);}
+\DoxyCodeLine{00103\ \ \ \ \ \}}
+\DoxyCodeLine{00104\ \ \ \ \ A.setEgzaminas(dist(mt));}
+\DoxyCodeLine{00105\ \}}
+\DoxyCodeLine{00106\ }
+\DoxyCodeLine{00107\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00108\ \textcolor{keywordtype}{void}\ automatine\_ivestis(T\ \&grupe,\ std::mt19937\ \&mt)\{}
+\DoxyCodeLine{00109\ \ \ \ \ \textcolor{keywordtype}{int}\ stud\_kiekis\ =\ ar\_skaicius(\textcolor{stringliteral}{"{}Įveskite\ studentų\ kiekį:\ "{}},\ 1,\ 1000000);}
+\DoxyCodeLine{00110\ \ \ \ \ \textcolor{keywordtype}{int}\ nd\_kiekis\ =\ ar\_skaicius(\textcolor{stringliteral}{"{}Įveskite\ kiek\ namų\ darbų\ pažymių\ norite\ sugeneruoti:\ "{}},\ 1,\ 10);\ }
+\DoxyCodeLine{00111\ \ \ \ \ reserve\_vietos(grupe,\ stud\_kiekis);}
+\DoxyCodeLine{00112\ \ \ \ \ }
+\DoxyCodeLine{00113\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keywordtype}{int}\ j=0;\ j\ <\ stud\_kiekis;\ j++)\{}
+\DoxyCodeLine{00114\ \ \ \ \ \ \ \ \ \doxymbox{\hyperlink{class_studentas}{Studentas}}\ tempStudentas;}
+\DoxyCodeLine{00115\ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_zmogus_a1cfb82338adcdbeecccebb8c77b4aaf4}{setVardas}}(\textcolor{stringliteral}{"{}Vardas"{}}\ +\ std::to\_string(j\ +\ 1));}
+\DoxyCodeLine{00116\ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_zmogus_a604c508fa587671a7d1df8f0522c63e9}{setPavarde}}(\textcolor{stringliteral}{"{}Pavarde"{}}\ +\ std::to\_string(j\ +\ 1));}
+\DoxyCodeLine{00117\ \ \ \ \ \ \ \ \ generuoti\_paz(tempStudentas,\ nd\_kiekis,\ mt);}
+\DoxyCodeLine{00118\ }
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ tempStudentas.\doxymbox{\hyperlink{class_studentas_aec2debe11decf8a0a302c8a0dc806c31}{galBalas}}();}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ grupe.push\_back(std::move(tempStudentas));}
+\DoxyCodeLine{00121\ \ \ \ \ \}}
+\DoxyCodeLine{00122\ }
+\DoxyCodeLine{00123\ \}}
+\DoxyCodeLine{00124\ }
+\DoxyCodeLine{00125\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00126\ \textcolor{keywordtype}{void}\ nuskaityti\_faila(T\ \&grupe,\ \textcolor{keyword}{const}\ std::string\ failoPavadinimas)\{}
+\DoxyCodeLine{00127\ \ \ \ \ std::ifstream\ f(failoPavadinimas);}
+\DoxyCodeLine{00128\ }
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{keywordflow}{if}(!f.is\_open())\{}
+\DoxyCodeLine{00130\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Nepavyko\ atidaryti\ failo:\ "{}}\ <<\ failoPavadinimas\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00132\ \ \ \ \ \}}
+\DoxyCodeLine{00133\ }
+\DoxyCodeLine{00134\ \ \ \ \ f.seekg(0,\ std::ios::end);\ }
+\DoxyCodeLine{00135\ \ \ \ \ std::streamsize\ file\_size\ =\ f.tellg();}
+\DoxyCodeLine{00136\ \ \ \ \ f.seekg(0,\ std::ios::beg);\ }
+\DoxyCodeLine{00137\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ eil\_sk\ =\ file\_size\ /\ 134;}
+\DoxyCodeLine{00138\ \ \ \ \ reserve\_vietos(grupe,\ eil\_sk);}
+\DoxyCodeLine{00139\ \ \ \ \ }
+\DoxyCodeLine{00140\ \ \ \ \ std::string\ eilute;}
+\DoxyCodeLine{00141\ \ \ \ \ std::getline\ (f,\ eilute);}
+\DoxyCodeLine{00142\ }
+\DoxyCodeLine{00143\ \ \ \ \ \doxymbox{\hyperlink{class_studentas}{Studentas}}\ tempStudentas;\ }
+\DoxyCodeLine{00144\ \ \ \ \ \textcolor{keywordflow}{while}(f\ >>\ tempStudentas)\{}
+\DoxyCodeLine{00145\ \ \ \ \ \ \ \ \ grupe.push\_back(std::move(tempStudentas));}
+\DoxyCodeLine{00146\ \ \ \ \ \}}
+\DoxyCodeLine{00147\ }
+\DoxyCodeLine{00148\ \ \ \ \ f.close();}
+\DoxyCodeLine{00149\ \};}
+\DoxyCodeLine{00150\ }
+\DoxyCodeLine{00151\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00152\ \textcolor{keywordtype}{void}\ rodyti\_lentele(\textcolor{keyword}{const}\ T\ \&grupe)\{}
+\DoxyCodeLine{00153\ \ \ \ \ std::cout\ <<\ \textcolor{charliteral}{'\(\backslash\)n'}\ <<\ \textcolor{stringliteral}{"{}Studentų\ duomenys:\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00154\ \ \ \ \ std::cout\ <<\ std::string(67,\ \textcolor{charliteral}{'-\/'})\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00155\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(14)\ <<\ \textcolor{stringliteral}{"{}Vardas"{}}\ }
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(16)\ <<\ \textcolor{stringliteral}{"{}Pavarde"{}}\ }
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(16)\ <<\ \textcolor{stringliteral}{"{}Galutinis\ (Vid.)"{}}}
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(16)\ <<\ \textcolor{stringliteral}{"{}Galutinis\ (Med.)"{}}<<\ \textcolor{stringliteral}{"{}|\(\backslash\)n"{}};}
+\DoxyCodeLine{00159\ \ \ \ \ std::cout\ <<\ std::string(67,\ \textcolor{charliteral}{'-\/'})\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00160\ }
+\DoxyCodeLine{00161\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keyword}{const}\ \textcolor{keyword}{auto}\ \&A\ :\ grupe)\ \{}
+\DoxyCodeLine{00162\ \ \ \ \ \ \ \ \ std::cout\ <<\ A\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00163\ \ \ \ \ \};}
+\DoxyCodeLine{00164\ \ \ \ \ std::cout\ <<\ std::string(67,\ \textcolor{charliteral}{'-\/'})\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00165\ \};}
+\DoxyCodeLine{00166\ }
+\DoxyCodeLine{00167\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00168\ \textcolor{keywordtype}{void}\ rodyti\_rezultatus(\textcolor{keyword}{const}\ T\ \&grupe)\{}
+\DoxyCodeLine{00169\ \ \ \ \ \textcolor{keywordtype}{int}\ limit\ =\ 30;\ }
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00171\ \ \ \ \ \textcolor{keywordflow}{if}\ (grupe.size()\ >\ limit)\ \{}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nStudentų\ kiekis\ didelis\ ("{}}\ <<\ grupe.size()\ <<\ \textcolor{stringliteral}{"{})."{}};\ }
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Rezultatai\ bus\ išsaugoti\ faile.\(\backslash\)n"{}};}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ std::string\ failoPavadinimas;}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Įveskite\ failo\ pavadinimą\ į\ kurį\ norite\ išsaugoti\ rezultatus:\ "{}};}
+\DoxyCodeLine{00176\ \ \ \ \ \ \ \ \ std::cin\ >>\ failoPavadinimas;}
+\DoxyCodeLine{00177\ \ \ \ \ \ \ \ \ rasyti\_i\_faila(grupe,\ failoPavadinimas);}
+\DoxyCodeLine{00178\ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00179\ \ \ \ \ \ \ \ \ rodyti\_lentele(grupe);}
+\DoxyCodeLine{00180\ \ \ \ \ \}}
+\DoxyCodeLine{00181\ \}}
+\DoxyCodeLine{00182\ }
+\DoxyCodeLine{00183\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00184\ \textcolor{keywordtype}{void}\ rasyti\_i\_faila(\textcolor{keyword}{const}\ T\ \&grupe,\ std::string\ failoPavadinimas)\{}
+\DoxyCodeLine{00185\ \ \ \ \ std::ofstream\ f(failoPavadinimas);}
+\DoxyCodeLine{00186\ }
+\DoxyCodeLine{00187\ \ \ \ \ \textcolor{keywordflow}{if}\ (!f.is\_open())\ \{}
+\DoxyCodeLine{00188\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Klaida!\ Nepavyko\ sukurti\ failo.\(\backslash\)n"{}};}
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{00190\ \ \ \ \ \}}
+\DoxyCodeLine{00191\ }
+\DoxyCodeLine{00192\ \ \ \ \ f\ <<\ std::string(67,\ \textcolor{charliteral}{'-\/'})\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00193\ \ \ \ \ f\ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(14)\ <<\ \textcolor{stringliteral}{"{}Vardas"{}}\ }
+\DoxyCodeLine{00194\ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(16)\ <<\ \textcolor{stringliteral}{"{}Pavardė"{}}\ }
+\DoxyCodeLine{00195\ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(16)\ <<\ \textcolor{stringliteral}{"{}Galutinis\ (Vid.)"{}}}
+\DoxyCodeLine{00196\ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}|"{}}\ <<\ std::left\ <<\ std::setw(16)\ <<\ \textcolor{stringliteral}{"{}Galutinis\ (Med.)"{}}<<\ \textcolor{stringliteral}{"{}|\(\backslash\)n"{}};}
+\DoxyCodeLine{00197\ \ \ \ \ f\ <<\ std::string(67,\ \textcolor{charliteral}{'-\/'})\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00198\ }
+\DoxyCodeLine{00199\ \ \ \ \ \textcolor{keywordflow}{for}(\textcolor{keyword}{const}\ \textcolor{keyword}{auto}\ \&A\ :\ grupe)\{}
+\DoxyCodeLine{00200\ \ \ \ \ \ \ \ \ f\ <<\ A\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00201\ \ \ \ \ \}}
+\DoxyCodeLine{00202\ \ \ \ \ f\ <<\ std::string(67,\ \textcolor{charliteral}{'-\/'})\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00203\ }
+\DoxyCodeLine{00204\ \ \ \ \ f.close();}
+\DoxyCodeLine{00205\ \}}
+\DoxyCodeLine{00206\ }
+\DoxyCodeLine{00207\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>}
+\DoxyCodeLine{00208\ \textcolor{keywordtype}{void}\ rusiavimo\_meniu(T\ \&grupe)\{}
+\DoxyCodeLine{00209\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nPasirinkite\ rūšiavimo\ būdą:\(\backslash\)n"{}};}
+\DoxyCodeLine{00210\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}1.\ Rūšiuoti\ pagal\ Vardą/Pavardę\(\backslash\)n"{}};}
+\DoxyCodeLine{00211\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}2.\ Rūšiuoti\ pagal\ galutinį\ rezultatą\(\backslash\)n"{}};}
+\DoxyCodeLine{00212\ \ \ \ \ \textcolor{keywordtype}{int}\ r\ =\ ar\_skaicius(\textcolor{stringliteral}{"{}Jūsų\ pasirinkimas:\ "{}},\ 1,\ 2);}
+\DoxyCodeLine{00213\ \ \ \ \ }
+\DoxyCodeLine{00214\ \ \ \ \ \textcolor{keywordflow}{if}\ (r\ ==\ 1)\{}
+\DoxyCodeLine{00215\ \ \ \ \ \ \ \ \ rusiavimasPV(grupe);}
+\DoxyCodeLine{00216\ \ \ \ \ \}\ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (r\ ==\ 2)\{}
+\DoxyCodeLine{00217\ \ \ \ \ \ \ \ \ rusiavimasG(grupe);}
+\DoxyCodeLine{00218\ \ \ \ \ \}}
+\DoxyCodeLine{00219\ \}}
+\DoxyCodeLine{00220\ }
+\DoxyCodeLine{00221\ }
+\DoxyCodeLine{00222\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>\ }
+\DoxyCodeLine{00223\ \textcolor{keywordtype}{void}\ spartos\_analize(T\ \&grupe,\ T\ \&kietiakai,\ T\ \&vargsiukai,\ \textcolor{keyword}{const}\ std::string\ failoPavadinimas,\ \textcolor{keywordtype}{int}\ kartojimai\ =\ 3)\{}
+\DoxyCodeLine{00224\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nAnalizuojamas\ failas:\ "{}}\ <<\ failoPavadinimas\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00225\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_nuskaitymas\ =\ 0.0;}
+\DoxyCodeLine{00226\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_rusiavimas\ =\ 0.0;}
+\DoxyCodeLine{00227\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_dalijimas\ =\ 0.0;}
+\DoxyCodeLine{00228\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_kietiakai\ =\ 0.0;}
+\DoxyCodeLine{00229\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_vargsiukai\ =\ 0.0;}
+\DoxyCodeLine{00230\ \ \ \ \ }
+\DoxyCodeLine{00231\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ k\ =\ 0;\ k\ <\ kartojimai;\ k++)\{}
+\DoxyCodeLine{00232\ \ \ \ \ \ \ \ \ grupe.clear();}
+\DoxyCodeLine{00233\ \ \ \ \ \ \ \ \ vargsiukai.clear();}
+\DoxyCodeLine{00234\ \ \ \ \ \ \ \ \ kietiakai.clear();}
+\DoxyCodeLine{00235\ }
+\DoxyCodeLine{00236\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00237\ \ \ \ \ \ \ \ \ nuskaityti\_faila(grupe,\ failoPavadinimas);}
+\DoxyCodeLine{00238\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00239\ \ \ \ \ \ \ \ \ suma\_nuskaitymas\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00240\ }
+\DoxyCodeLine{00241\ \ \ \ \ \ \ \ \ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00242\ \ \ \ \ \ \ \ \ rusiavimasG(grupe);}
+\DoxyCodeLine{00243\ \ \ \ \ \ \ \ \ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00244\ \ \ \ \ \ \ \ \ suma\_rusiavimas\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00245\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00246\ \ \ \ \ \ \ \ \ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00247\ \ \ \ \ \ \ \ \ dalinti\_studentus3(grupe,\ vargsiukai);}
+\DoxyCodeLine{00248\ \ \ \ \ \ \ \ \ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00249\ \ \ \ \ \ \ \ \ suma\_dalijimas\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00250\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00251\ \ \ \ \ \ \ \ \ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00252\ \ \ \ \ \ \ \ \ rasyti\_i\_faila(grupe,\ \textcolor{stringliteral}{"{}kietiakai\_"{}}\ +\ (failoPavadinimas));}
+\DoxyCodeLine{00253\ \ \ \ \ \ \ \ \ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00254\ \ \ \ \ \ \ \ \ suma\_kietiakai\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00255\ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00256\ \ \ \ \ \ \ \ \ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00257\ \ \ \ \ \ \ \ \ rasyti\_i\_faila(vargsiukai,\ \textcolor{stringliteral}{"{}vargsiukai\_"{}}\ +\ (failoPavadinimas));}
+\DoxyCodeLine{00258\ \ \ \ \ \ \ \ \ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00259\ \ \ \ \ \ \ \ \ suma\_vargsiukai\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00260\ \ \ \ \ \}\ }
+\DoxyCodeLine{00261\ }
+\DoxyCodeLine{00262\ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_nuskaitymas\ =\ suma\_nuskaitymas\ /\ kartojimai;}
+\DoxyCodeLine{00263\ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_rusiavimas\ =\ suma\_rusiavimas\ /\ kartojimai;}
+\DoxyCodeLine{00264\ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_dalijimas\ =\ suma\_dalijimas\ /\ kartojimai;}
+\DoxyCodeLine{00265\ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_kietiakai\ =\ suma\_kietiakai\ /\ kartojimai;}
+\DoxyCodeLine{00266\ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_vargsiukai\ =\ suma\_vargsiukai\ /\ kartojimai;}
+\DoxyCodeLine{00267\ \ \ \ \ \textcolor{keywordtype}{double}\ bendras\_vid\ =\ vid\_nuskaitymas\ +\ vid\_rusiavimas\ +\ vid\_dalijimas\ +\ vid\_kietiakai\ +\ vid\_vargsiukai;}
+\DoxyCodeLine{00268\ }
+\DoxyCodeLine{00269\ \ \ \ \ std::cout\ <<\ std::fixed\ <<\ std::setprecision(6);}
+\DoxyCodeLine{00270\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ duomenų\ nuskaitymas:\ \ \ \ \ \ \ \ \ "{}}\ <<\ vid\_nuskaitymas\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00271\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ duomenų\ rūšiavimas:\ \ \ \ \ \ \ \ \ \ "{}}\ <<\ vid\_rusiavimas\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00272\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ studentų\ dalijimas:\ \ \ \ \ \ \ \ \ \ "{}}\ <<\ vid\_dalijimas\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00273\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ kietiakių\ įrašymas\ į\ failą:\ \ "{}}\ <<\ vid\_kietiakai\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00274\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ vargšiukų\ įrašymas\ į\ failą:\ \ "{}}\ <<\ vid\_vargsiukai\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00275\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Bendras\ vidutinis\ testo\ laikas:\ \ \ \ \ \ \ \ "{}}\ <<\ bendras\_vid\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00276\ \}}
+\DoxyCodeLine{00277\ }
+\DoxyCodeLine{00278\ }
+\DoxyCodeLine{00279\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>\ }
+\DoxyCodeLine{00280\ \textcolor{keywordtype}{void}\ dalijimo\_analize(T\ \&grupe,\ T\ \&kietiakai,\ T\ \&vargsiukai,\ \textcolor{keyword}{const}\ std::string\ failoPavadinimas,\ \textcolor{keywordtype}{int}\ kartojimai\ =\ 3)\{}
+\DoxyCodeLine{00281\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nAnalizuojamas\ failas:\ "{}}\ <<\ failoPavadinimas\ <<\ \textcolor{charliteral}{'\(\backslash\)n'};}
+\DoxyCodeLine{00282\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_dalijimas1\ =\ 0.0;}
+\DoxyCodeLine{00283\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_dalijimas2\ =\ 0.0;}
+\DoxyCodeLine{00284\ \ \ \ \ \textcolor{keywordtype}{double}\ suma\_dalijimas3\ =\ 0.0;}
+\DoxyCodeLine{00285\ }
+\DoxyCodeLine{00286\ \ \ \ \ T\ grupe\_kopija;}
+\DoxyCodeLine{00287\ \ \ \ \ nuskaityti\_faila(grupe\_kopija,\ failoPavadinimas);}
+\DoxyCodeLine{00288\ \ \ \ \ rusiavimasG(grupe\_kopija);}
+\DoxyCodeLine{00289\ }
+\DoxyCodeLine{00290\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ k\ =\ 0;\ k\ <\ kartojimai;\ k++)\{}
+\DoxyCodeLine{00291\ \ \ \ \ \ \ \ \ grupe\ =\ grupe\_kopija;}
+\DoxyCodeLine{00292\ \ \ \ \ \ \ \ \ vargsiukai.clear();}
+\DoxyCodeLine{00293\ \ \ \ \ \ \ \ \ kietiakai.clear();}
+\DoxyCodeLine{00294\ }
+\DoxyCodeLine{00295\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00296\ \ \ \ \ \ \ \ \ dalinti\_studentus1(grupe,\ kietiakai,\ vargsiukai);}
+\DoxyCodeLine{00297\ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00298\ \ \ \ \ \ \ \ \ suma\_dalijimas1\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00299\ }
+\DoxyCodeLine{00300\ }
+\DoxyCodeLine{00301\ \ \ \ \ \ \ \ \ grupe\ =\ grupe\_kopija;}
+\DoxyCodeLine{00302\ \ \ \ \ \ \ \ \ vargsiukai.clear();}
+\DoxyCodeLine{00303\ \ \ \ \ \ \ \ \ kietiakai.clear();}
+\DoxyCodeLine{00304\ }
+\DoxyCodeLine{00305\ \ \ \ \ \ \ \ \ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00306\ \ \ \ \ \ \ \ \ dalinti\_studentus2(grupe,\ vargsiukai);}
+\DoxyCodeLine{00307\ \ \ \ \ \ \ \ \ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00308\ \ \ \ \ \ \ \ \ suma\_dalijimas2\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00309\ }
+\DoxyCodeLine{00310\ }
+\DoxyCodeLine{00311\ \ \ \ \ \ \ \ \ grupe\ =\ grupe\_kopija;}
+\DoxyCodeLine{00312\ \ \ \ \ \ \ \ \ vargsiukai.clear();}
+\DoxyCodeLine{00313\ \ \ \ \ \ \ \ \ kietiakai.clear();}
+\DoxyCodeLine{00314\ }
+\DoxyCodeLine{00315\ \ \ \ \ \ \ \ \ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00316\ \ \ \ \ \ \ \ \ dalinti\_studentus3(grupe,\ vargsiukai);}
+\DoxyCodeLine{00317\ \ \ \ \ \ \ \ \ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00318\ \ \ \ \ \ \ \ \ suma\_dalijimas3\ +=\ std::chrono::duration<double>(end\ -\/\ start).count();}
+\DoxyCodeLine{00319\ \ \ \ \ \}}
+\DoxyCodeLine{00320\ }
+\DoxyCodeLine{00321\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_dalijimas1\ =\ suma\_dalijimas1\ /\ kartojimai;}
+\DoxyCodeLine{00322\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_dalijimas2\ =\ suma\_dalijimas2\ /\ kartojimai;}
+\DoxyCodeLine{00323\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{double}\ vid\_dalijimas3\ =\ suma\_dalijimas3\ /\ kartojimai;}
+\DoxyCodeLine{00324\ }
+\DoxyCodeLine{00325\ \ \ \ \ \ \ \ \ std::cout\ <<\ std::fixed\ <<\ std::setprecision(6);}
+\DoxyCodeLine{00326\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ studentų\ dalijimas\ 1:\ \ \ \ \ \ \ \ \ \ "{}}\ <<\ vid\_dalijimas1\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00327\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ studentų\ dalijimas\ 2:\ \ \ \ \ \ \ \ \ \ "{}}\ <<\ vid\_dalijimas2\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00328\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Vidutinis\ studentų\ dalijimas\ 3:\ \ \ \ \ \ \ \ \ \ "{}}\ <<\ vid\_dalijimas3\ <<\ \textcolor{stringliteral}{"{}s\(\backslash\)n"{}};}
+\DoxyCodeLine{00329\ }
+\DoxyCodeLine{00330\ \}}
+\DoxyCodeLine{00331\ }
+\DoxyCodeLine{00332\ }
+\DoxyCodeLine{00333\ \textcolor{keyword}{const}\ \textcolor{keywordtype}{int}\ failu\_kiekis\ =\ 5;}
+\DoxyCodeLine{00334\ \textcolor{keyword}{const}\ std::array<int,\ failu\_kiekis>\ failu\_dydziai\ =\ \{1000,\ 10000,\ 100000,\ 1000000,\ 10000000\};}
+\DoxyCodeLine{00335\ \textcolor{keyword}{const}\ std::array<std::string,\ failu\_kiekis>\ failai\ =\ \{\textcolor{stringliteral}{"{}stud1000.txt"{}},\ \textcolor{stringliteral}{"{}stud10000.txt"{}},\ \textcolor{stringliteral}{"{}stud100000.txt"{}},\ \textcolor{stringliteral}{"{}stud1000000.txt"{}},\ \textcolor{stringliteral}{"{}stud10000000.txt"{}}\};}
+\DoxyCodeLine{00336\ }
+\DoxyCodeLine{00337\ \textcolor{keyword}{template}\ <\textcolor{keyword}{typename}\ T>\ }
+\DoxyCodeLine{00338\ \textcolor{keywordtype}{void}\ paleisti\_programa(std::mt19937\ \&mt)\{}
+\DoxyCodeLine{00339\ \ \ \ \ \ T\ grupe;}
+\DoxyCodeLine{00340\ \ \ \ \ \ T\ kietiakai;}
+\DoxyCodeLine{00341\ \ \ \ \ \ T\ vargsiukai;}
+\DoxyCodeLine{00342\ \ \ \ \ }
+\DoxyCodeLine{00343\ \ \ \ \ \textcolor{keywordtype}{int}\ pasirinkimas;}
+\DoxyCodeLine{00344\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{do}\{}
+\DoxyCodeLine{00345\ \ \ \ \ \ \ \ \ \ \ \ \ rodyti\_meniu();}
+\DoxyCodeLine{00346\ \ \ \ \ \ \ \ \ \ \ \ \ pasirinkimas\ =\ ar\_skaicius(\textcolor{stringliteral}{"{}\(\backslash\)nPasirinkite\ veiksma\ (0-\/9):\ "{}},\ 0,\ 9);}
+\DoxyCodeLine{00347\ }
+\DoxyCodeLine{00348\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{switch}(pasirinkimas)\{}
+\DoxyCodeLine{00349\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 0:\ }
+\DoxyCodeLine{00350\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Darbas\ baigtas\(\backslash\)n"{}};}
+\DoxyCodeLine{00351\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00352\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{00353\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rankine\_ivestis(grupe);}
+\DoxyCodeLine{00354\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rusiavimo\_meniu(grupe);}
+\DoxyCodeLine{00355\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rodyti\_lentele(grupe);}
+\DoxyCodeLine{00356\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00357\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{00358\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ automatine\_ivestis(grupe,\ mt);}
+\DoxyCodeLine{00359\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rusiavimo\_meniu(grupe);}
+\DoxyCodeLine{00360\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rodyti\_rezultatus(grupe);}
+\DoxyCodeLine{00361\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00362\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:\ \{}
+\DoxyCodeLine{00363\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Įveskite\ failo\ pavadinimą:\ "{}};}
+\DoxyCodeLine{00364\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::string\ failas;}
+\DoxyCodeLine{00365\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cin\ >>\ failas;\ }
+\DoxyCodeLine{00366\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ nuskaityti\_faila(grupe,\ failas);}
+\DoxyCodeLine{00367\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!grupe.empty())\{}
+\DoxyCodeLine{00368\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rusiavimo\_meniu(grupe);}
+\DoxyCodeLine{00369\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rodyti\_rezultatus(grupe);}
+\DoxyCodeLine{00370\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00371\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00372\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00373\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:}
+\DoxyCodeLine{00374\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{char}\ input;}
+\DoxyCodeLine{00375\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Ar\ norite\ sugeneruoti\ testinius\ failus?\ (t/n):\ "{}};}
+\DoxyCodeLine{00376\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::\ cin\ >>\ input;}
+\DoxyCodeLine{00377\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(input\ ==\ \textcolor{charliteral}{'t'})\{}
+\DoxyCodeLine{00378\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ failu\_kiekis;\ i++)\{}
+\DoxyCodeLine{00379\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!failas\_egzistuoja(failai[i]))\{}
+\DoxyCodeLine{00380\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ start\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00381\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ generuoti\_faila(failai[i],\ failu\_dydziai[i],\ 10,\ mt);}
+\DoxyCodeLine{00382\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{auto}\ end\ =\ std::chrono::high\_resolution\_clock::now();}
+\DoxyCodeLine{00383\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::chrono::duration<double>\ f\_sukurimas\ =\ end\ -\/\ start;}
+\DoxyCodeLine{00384\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ std::fixed\ <<\ std::setprecision(6);}
+\DoxyCodeLine{00385\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Failo\ "{}}\ <<\ failai[i]\ <<\ \textcolor{stringliteral}{"{}\ generavimo\ laikas:\ "{}}\ <<\ \ \ f\_sukurimas.count()\ <<\ \textcolor{stringliteral}{"{}s.\(\backslash\)n"{}};}
+\DoxyCodeLine{00386\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{else}\{}
+\DoxyCodeLine{00387\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Failas\ "{}}\ <<\ failai[i]\ <<\ \textcolor{stringliteral}{"{}\ jau\ egzistuoja.\(\backslash\)n"{}};}
+\DoxyCodeLine{00388\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00389\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00390\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ }
+\DoxyCodeLine{00391\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00392\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:}
+\DoxyCodeLine{00393\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ dalinti\_studentus1(grupe,\ kietiakai,\ vargsiukai);}
+\DoxyCodeLine{00394\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!kietiakai.empty())\{}
+\DoxyCodeLine{00395\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nKietiakai"{}};}
+\DoxyCodeLine{00396\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rodyti\_rezultatus(kietiakai);;}
+\DoxyCodeLine{00397\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00398\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(!vargsiukai.empty())\{}
+\DoxyCodeLine{00399\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nVargšiukai"{}};}
+\DoxyCodeLine{00400\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ rodyti\_rezultatus(vargsiukai);}
+\DoxyCodeLine{00401\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00402\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00403\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 6:}
+\DoxyCodeLine{00404\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nSpartos\ analizė:"{}};}
+\DoxyCodeLine{00405\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ failu\_kiekis;\ i++)\{}
+\DoxyCodeLine{00406\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ spartos\_analize(grupe,\ kietiakai,\ vargsiukai,\ failai[i]);}
+\DoxyCodeLine{00407\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00408\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};\ }
+\DoxyCodeLine{00409\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 7:}
+\DoxyCodeLine{00410\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nDalijimo\ analizė:"{}};}
+\DoxyCodeLine{00411\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{int}\ i\ =\ 0;\ i\ <\ failu\_kiekis;\ i++)\{}
+\DoxyCodeLine{00412\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ dalijimo\_analize(grupe,\ kietiakai,\ vargsiukai,\ failai[i]);}
+\DoxyCodeLine{00413\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00414\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};\ }
+\DoxyCodeLine{00415\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 8:\ }
+\DoxyCodeLine{00416\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ demonstracija();}
+\DoxyCodeLine{00417\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00418\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 9:\ \{}
+\DoxyCodeLine{00419\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ grupe.clear();}
+\DoxyCodeLine{00420\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ kietiakai.clear();}
+\DoxyCodeLine{00421\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ vargsiukai.clear();}
+\DoxyCodeLine{00422\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Studentų\ duomenis\ išvalyti\(\backslash\)n"{}};}
+\DoxyCodeLine{00423\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00424\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \}\ \ \ }
+\DoxyCodeLine{00425\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00426\ \ \ \ \ \ \ \ \ \}\ \textcolor{keywordflow}{while}(pasirinkimas\ !=\ 0);}
+\DoxyCodeLine{00427\ \}}
+
+\end{DoxyCode}
