@@ -90,6 +90,7 @@ Paleidus programą, terminale bus pateikiamas interaktyvus meniu. Programos ei
     - **`0`** – Išeiti iš programos.
 
 ---
+
 ### Versija v0.1 (pradinė realizacija)
 Pirmoji studentų valdymo programos versija orientuota į duomenų apdorojimą naudojant `std::vector` konteinerį.
 
@@ -213,6 +214,15 @@ Analizuojant `std::vector` ir `std::list` konteinerių veikimo spartą pastebimi
 - **Išlaikyta v1.2 veikimo logika:** duomenų įvestis (rankinė, automatinė, iš failo), rūšiavimas, dalijimas į grupes, spartos analizė su konteineriais.
 
 ---
+
+### Versija v2.0
+Šioje versijoje realizuota:
+- **Doxygen dokumentacija:** Sukurta kodo dokumentacija HTML ir LaTex formatu. Sugeneruoti failai įkelti į repozicijos katalogą `docs\`.
+- **Rule of Three**: Realizuota penkių metodų taisyklė, `Studentas` klasė papildyta perkleimo konstruktoriumi (`Studentas(Studentas&&)`) bei perkelimo priskyrimo operatoriumi (`operator=`).
+- **Unit testai (GoogleTest):** Realizuoti vienetiniai testai `Studentas` ir `Zmogus` klasėms (`tests/test_studentas.cpp`). Testuojami konstruktoriai, destruktoriai, *Rule of Five* (kopijavimo ir perkėlimo konstruktoriai bei priskyrimo operatoriai), `galBalas()` skaičiavimai (vidurkis ir mediana), srauto operatoriai (`<<`, `>>`), polimorfizmas bei rūšiavimo komparatoriai.
+
+---
+
 ### Spartos analizė
 Spartos analizė atlikta dirbant su `std::vector` ir `std::list` konteineriais naudojant iš anksto sugeneruotus testinius failus. Kiekvienas testas kartotas 5 kartus, o lentelėje pateikti gautų laiko matavimų vidurkiai sekundėmis.
 
@@ -226,13 +236,13 @@ Spartos analizė atlikta dirbant su `std::vector` ir `std::list` konteineriais n
 ### v0.2 rezultatai:
 **std::vector**
 
-| **failas**       | **generavimas** | **skaitymas** | **dalijimas** | **rašymas (kietiakai)** | **rašymas (vargšiukai)** | **bendras laikas** |
-| ---------------- | --------------- | ------------- | ------------- | ----------------------- | ------------------------ | ------------------ |
-| stud1000.txt     | 0.003594        | 0.002739      | 0.000101      | 0.001111                | 0.000898                 | 0.004850           |
-| stud10000.txt    | 0.022415        | 0.010926      | 0.000427      | 0.003970                | 0.002948                 | 0.018272           |
-| stud100000.txt   | 0.097393        | 0.091211      | 0.003741      | 0.033968                | 0.024201                 | 0.153122           |
-| stud1000000.txt  | 0.831372        | 0.888562      | 0.038575      | 0.314916                | 0.231454                 | 1.473507           |
-| stud10000000.txt | 7.98082         | 9.890693      | 0.786643      | 3.324069                | 2.467363                 | 16.468768          |
+| **failas**|**generavimas**|**skaitymas**|**dalijimas**|**rašymas (kietiakai)**|**rašymas (vargšiukai)**|**bendras laikas**|
+|---|---|---|---|---|---|---|
+|stud1000.txt|0.003594|0.002739|0.000101|0.001111|0.000898|0.004850|
+|stud10000.txt|0.022415|0.010926|0.000427|0.003970|0.002948|0.018272|
+|stud100000.txt|0.097393|0.091211|0.003741|0.033968|0.024201|0.153122|
+|stud1000000.txt|0.831372|0.888562|0.038575|0.314916|0.231454|1.473507|
+|stud10000000.txt|7.98082|9.890693|0.786643|3.324069|2.467363|16.468768|
 
 *Pastaba „Bendras laikas“ apima failo nuskaitymą, duomenų dalijimą ir abiejų rezultatų failų įrašymą (be failo generavimo laiko).*
 
@@ -317,7 +327,7 @@ Remiantis atlikta spartos analize, akivaizdu, kad duomenų konteinerio pasirinki
 Spartos analizė atlikta naudojant `std::vector` konteinerį su 1 mln. ir 10 mln. dydžio failais, palygintas struktūros ir klasės našumas priklausomai nuo kompiliatoriaus optimizavimo lygių (`-O1`, `-O2`, `-O3`).
 
 #### Struktūros rezultatai
-**O1**
+**-O1**
 | failas | skaitymas | rūšiavimas | dalijimas | rašymas (kietiakai) | rašymas (vargšiukai) | bendras laikas |
 |---|---|---|---|---|---|---|
 |stud1000000.txt|0.832109s|0.219143s|0.027216s|0.409055s|0.280362s|1.767885s|
@@ -325,7 +335,7 @@ Spartos analizė atlikta naudojant `std::vector` konteinerį su 1 mln. ir 10 mln
 
 <img width="285" height="177" alt="image" src="https://github.com/user-attachments/assets/7741140f-a393-4d78-abf1-db1ce7d3a91a" />
 
-**O2**
+**-O2**
 | failas | skaitymas | rūšiavimas | dalijimas | rašymas (kietiakai) | rašymas (vargšiukai) | bendras laikas |
 |---|---|---|---|---|---|---|
 |stud1000000.txt|0.801438s|0.191110s|0.019715s|0.408934s|0.285308s|1.706505s|
@@ -333,7 +343,7 @@ Spartos analizė atlikta naudojant `std::vector` konteinerį su 1 mln. ir 10 mln
 
 <img width="296" height="184" alt="image" src="https://github.com/user-attachments/assets/7e93e64e-e9da-4833-9762-747277cd757e" />
 
-**O3**
+**-O3**
 | failas | skaitymas | rūšiavimas | dalijimas | rašymas (kietiakai) | rašymas (vargšiukai) | bendras laikas |
 |---|---|---|---|---|---|---|
 |stud1000000.txt|0.796783s|0.191255s|0.019776s|0.397536s|0.283427s|1.688778s|
@@ -343,7 +353,7 @@ Spartos analizė atlikta naudojant `std::vector` konteinerį su 1 mln. ir 10 mln
 
 
 #### Klasės rezultatai
-**O1**
+**-O1**
 | failas | skaitymas | rūšiavimas | dalijimas | rašymas (kietiakai) | rašymas (vargšiukai) | bendras laikas |
 |---|---|---|---|---|---|---|
 |stud1000000.txt|0.943241s|0.703081s|0.045670s|0.394757s|0.278275s|2.365024s|
@@ -351,7 +361,7 @@ Spartos analizė atlikta naudojant `std::vector` konteinerį su 1 mln. ir 10 mln
 
 <img width="307" height="189" alt="image" src="https://github.com/user-attachments/assets/af5c7b5a-083f-4e1d-82b7-073a461358aa" />
 
-**O2**
+**-O2**
 | failas | skaitymas | rūšiavimas | dalijimas | rašymas (kietiakai) | rašymas (vargšiukai) | bendras laikas |
 |---|---|---|---|---|---|---|
 |stud1000000.txt|0.933333s|0.726413s|0.043378s|0.380865s|0.271358s|2.355347s|
@@ -359,7 +369,7 @@ Spartos analizė atlikta naudojant `std::vector` konteinerį su 1 mln. ir 10 mln
 
 <img width="297" height="182" alt="image" src="https://github.com/user-attachments/assets/b9693e8c-8d6a-4dc0-8a2b-3ca657390411" />
 
-**O3**
+**-O3**
 | failas | skaitymas | rūšiavimas | dalijimas | rašymas (kietiakai) | rašymas (vargšiukai) | bendras laikas |
 |---|---|---|---|---|---|---|
 |stud1000000.txt|0.929437s|0.727630s|0.042650s|0.388480s|0.270359s|2.358556s|
@@ -397,6 +407,10 @@ Rezultatai rodo, kad daugiausia laiko prireikia duomenų nuskaitymui. Dabartinė
 
 <img width="244" height="385" alt="image" src="https://github.com/user-attachments/assets/36cb6aec-c275-4176-baba-4a8a89b4439d" />
 
+---
 
-
+### v2.0 rezultatai:
+**std::vector -O3**
+|failas|skaitymas|rūšiavimas|dalijimas|rašymas (kietiakai)|rašymas (vargšiukai)|bendras laikas|
+|---|---|---|---|---|---|---|
 

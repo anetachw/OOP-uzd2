@@ -428,8 +428,25 @@ FodyWeavers.xsd
 *.msm
 *.msp
 
-# macOS
+# MacOS
 .DS_Store
 
-# build catalog 
+# Build catalog 
 build/
+
+# Compiled PDF and LaTeX build artifacts
+docs/latex/*.pdf
+docs/latex/*.aux
+docs/latex/*.log
+docs/latex/*.out
+docs/latex/*.toc
+docs/latex/*.lot
+docs/latex/*.lof
+docs/latex/*.idx
+docs/latex/*.ilg
+docs/latex/*.ind
+docs/latex/*.bbl
+docs/latex/*.blg
+docs/latex/*.fls
+docs/latex/*.fdb_latexmk
+docs/latex/*.synctex.gz
