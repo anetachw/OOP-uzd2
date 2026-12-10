@@ -113,7 +113,7 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md__c_1_2_users_2_aneta_2_desktop_2_c_09_09_2_o_o_p-uzd2_2_r_e_a_d_m_e"></a></p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
-Įdiegimo instrukcija</h2>
+Programos įdiegimo instrukcija</h2>
 <p>Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.15) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:</p>
 <ul>
 <li><b>Windows:</b> <div class="fragment"><div class="line">winget install BrechtSanders.WinLibs.POSIX.UCRT</div>
@@ -177,13 +177,14 @@ Naudojimosi instrukcija</h2>
 <li>**<span class="tt">5</span>** – Padalinti studentus į dvi kategorijas (<em>vargšiukus_ ir _kietiakus</em>).</li>
 <li>**<span class="tt">6</span>** – Atlikti spartos analizę (matuojant nuskaitymo, rūšiavimo, dalijimo ir failų rašymo laiką).</li>
 <li>**<span class="tt">7</span>** – Atlikti studentų dalijimo strategijų greičio analizę.</li>
-<li>**<span class="tt">8</span>** – Išvalyti esamus studentų duomenis atmintyje.</li>
+<li>**<span class="tt">8</span>** – Atlikti klasių testavimą \ demonstraciiją.</li>
+<li>**<span class="tt">9</span>** – Išvalyti esamus studentų duomenis atmintyje.</li>
 <li>**<span class="tt">0</span>** – Išeiti iš programos.</li>
 </ul>
 </li>
 </ol>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
 Versija v0.1 (pradinė realizacija)</h2>
 <p>Pirmoji studentų valdymo programos versija orientuota į duomenų apdorojimą naudojant <span class="tt">std::vector</span> konteinerį.</p>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
@@ -337,7 +338,15 @@ Versija v1.5</h2>
 <li><b>Išlaikyta v1.2 veikimo logika:</b> duomenų įvestis (rankinė, automatinė, iš failo), rūšiavimas, dalijimas į grupes, spartos analizė su konteineriais.</li>
 </ul>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md30"></a>
+Versija v2.0</h2>
+<p>Šioje versijoje realizuota:</p><ul>
+<li><b>Doxygen dokumentacija:</b> Sukurta kodo dokumentacija HTML ir LaTex formatu. Sugeneruoti failai įkelti į repozicijos katalogą <span class="tt">docs\</span>.</li>
+<li><b>Rule of Three</b>: Realizuota penkių metodų taisyklė, <span class="tt"><a class="el" href="class_studentas.html" title="Išvestinė Studentas klasė, paveldinti Zmogus ir sauganti pažymius bei galutinius balus.">Studentas</a></span> klasė papildyta perkleimo konstruktoriumi (<span class="tt"><a class="el" href="class_studentas.html" title="Išvestinė Studentas klasė, paveldinti Zmogus ir sauganti pažymius bei galutinius balus.">Studentas</a>(<a class="el" href="class_studentas.html" title="Išvestinė Studentas klasė, paveldinti Zmogus ir sauganti pažymius bei galutinius balus.">Studentas</a>&amp;&amp;)</span>) bei perkelimo priskyrimo operatoriumi (<span class="tt">operator=</span>).</li>
+<li><b>Unit testai (GoogleTest):</b> Realizuoti vienetiniai testai <span class="tt"><a class="el" href="class_studentas.html" title="Išvestinė Studentas klasė, paveldinti Zmogus ir sauganti pažymius bei galutinius balus.">Studentas</a></span> ir <span class="tt"><a class="el" href="class_zmogus.html" title="Abstrakti Zmogus klasė, sauganti vardą ir pavardę.">Zmogus</a></span> klasėms (<span class="tt">tests/test_studentas.cpp</span>). Testuojami konstruktoriai, destruktoriai, <em>Rule of Five</em> (kopijavimo ir perkėlimo konstruktoriai bei priskyrimo operatoriai), <span class="tt">galBalas()</span> skaičiavimai (vidurkis ir mediana), srauto operatoriai (<span class="tt">&lt;&lt;</span>, <span class="tt">&gt;&gt;</span>), polimorfizmas bei rūšiavimo komparatoriai.</li>
+</ul>
+<hr  />
+<h2 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
 Spartos analizė</h2>
 <p>Spartos analizė atlikta dirbant su <span class="tt">std::vector</span> ir <span class="tt">std::list</span> konteineriais naudojant iš anksto sugeneruotus testinius failus. Kiekvienas testas kartotas 5 kartus, o lentelėje pateikti gautų laiko matavimų vidurkiai sekundėmis.</p>
 <p><b>Testavimo sistemos parametrai</b></p><ul>
@@ -347,7 +356,7 @@ Spartos analizė</h2>
 <li>OPTIMIZATION LEVEL: -O3</li>
 </ul>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md32"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
 v0.2 rezultatai:</h2>
 <p><b>std::vector</b></p>
 <table class="markdownTable">
@@ -367,9 +376,9 @@ v0.2 rezultatai:</h2>
 <p><em>Pastaba „Bendras laikas“ apima failo nuskaitymą, duomenų dalijimą ir abiejų rezultatų failų įrašymą (be failo generavimo laiko).</em></p>
 <p>Atlikta spartos analizė įrodo, kad optimizuota programa pasižymi linijiniu laiko sudėtingumu (O(N)): padidinus duomenų kiekį 10 kartų, apdorojimo laikas padidėja proporcingai. Pagrindinis programos laiko sąnaudų šaltinis yra nuskaitymo ir rašymo operacijos, tuo tarpu pati duomenų dalijimo operacija atmintyje atliekama labai greitai, net ir su 10 mln. įrašų.</p>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md34"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
 v0.3 rezultatai:</h2>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md35"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md37"></a>
 std::vector</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -386,7 +395,7 @@ std::vector</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">8.022778s  </td><td class="markdownTableBodyNone">2.946046s  </td><td class="markdownTableBodyNone">1.021856s  </td><td class="markdownTableBodyNone">3.151983s  </td><td class="markdownTableBodyNone">2.265385s  </td><td class="markdownTableBodyNone">17.408047s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/9d448249-dfb0-476b-aab2-6b38e1acce3b" alt="image" width="345" height="485" class="inline"/></p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md36"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
 std::list</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -406,9 +415,9 @@ std::list</h3>
 <p>Abiejų konteinerių atveju atlikta spartos analizė įrodo, kad optimizuota programa pasižymi linijiniu laiko sudėtingumu (O(N)): padidinus duomenų kiekį 10 kartų, apdorojimo laikas padidėja proporcingai. Didžioji dalis laiko skiriama failų skaitymo ir rašymo operacijoms bei duomenų rūšiavimui, tuo tarpu pati duomenų dalijimo operacijos atmintyje atliekamos labai greitai, net ir su 10 mln. įrašų.</p>
 <p>Lyginant konteinerių rezultatus std::vector duomenų rūšiavimo etape Pasirodė pastebimai greitesnis dirbant su dideliais kiekiais (pvz., prie 10 mln. įrašų atevju vektoriui prireikė ~2.95 s, o sąrašui ~9.91 s). Todėl dirbant su 10 mln. įrašų bendras std::vector vykdymo laikas (~17.41 s ) maždaug 1,5 karto trumpesnis lyginant su std::list ( ~25.77 s).</p>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md38"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md40"></a>
 v0.3.1 rezultatai:</h2>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md39"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md41"></a>
 std::list</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -428,10 +437,10 @@ std::list</h3>
 <p>Palyginus v0.3 ir v0.3.1 std::list realizacijas paaiškėjo, kad konteinerio vidinė sandara turi kritinę įtaką programos greičiui. Kai studentai saugomi sąraše, tačiau jų vidiniai pažymiai yra vektoriaus tipo (v0.3 std::list lentelė), programa veikia pastebimai sparčiau. Kai ir patys studentai, ir jų pažymiai yra saugomi kaip std::list (v0.3.1 std::list lentelė), dirbant su dideliais duomenų kiekiais sistema susiduria su milžinišku sulėtėjimu.</p>
 <p>Palyginus v0.3 std::vector ir v0.3.1 std::list rezultatus matome, kad dirbant su std::vector, apdorojimo laikas auga nuosekliai. Tuo tarpu std::list prie 10 mln. įrašų susiduria su drastišku sulėtėjimu dėl dinaminės atminties fragmentavimo ir rodyklių sekimo. Todėl 10 mln. įrašų atveju bendras std::vector vykdymo laikas (~17.22 s) yra maždaug 8,5 karto trumpesnis lyginant su std::list (~147.41 s).</p>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md41"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md43"></a>
 v1.0 rezultatai:</h2>
 <p>Spartos analizėje studentų dalijimui panaudota greičiausia 3 dalijimo strategija. </p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md42"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md44"></a>
 std::vector</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -448,7 +457,7 @@ std::vector</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">7.960285s  </td><td class="markdownTableBodyNone">2.699411s  </td><td class="markdownTableBodyNone">0.260887s  </td><td class="markdownTableBodyNone">3.644756s  </td><td class="markdownTableBodyNone">2.707295s  </td><td class="markdownTableBodyNone">17.272633s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/042c2ec8-b24a-4e8a-b402-97b725bd1cca" alt="image" width="345" height="485" class="inline"/></p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md43"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md45"></a>
 std::list</h3>
 <table class="markdownTable">
 <tr class="markdownTableHead">
@@ -467,12 +476,12 @@ std::list</h3>
 <p><img src="https://github.com/user-attachments/assets/269d5002-4515-4183-acad-8cbc307b15a8" alt="image" width="345" height="485" class="inline"/></p>
 <p>Remiantis atlikta spartos analize, akivaizdu, kad duomenų konteinerio pasirinkimas turi milžinišką įtaką programos veikimo greičiui, analogiškai kaip ir v0.3 versijoje. Pritaikytos 3 strategijos dalijimo funkcijos studentų skaidymą atlieką greičiau tiek std::list, tiek std::vector atveju.</p>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md45"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md47"></a>
 v1.1 rezultatai:</h2>
 <p>Spartos analizė atlikta naudojant <span class="tt">std::vector</span> konteinerį su 1 mln. ir 10 mln. dydžio failais, palygintas struktūros ir klasės našumas priklausomai nuo kompiliatoriaus optimizavimo lygių (<span class="tt">-O1</span>, <span class="tt">-O2</span>, <span class="tt">-O3</span>).</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md46"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md48"></a>
 Struktūros rezultatai</h3>
-<p><b>O1</b> </p><table class="markdownTable">
+<p><b>-O1</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
 <tr class="markdownTableRowOdd">
@@ -481,7 +490,7 @@ Struktūros rezultatai</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">8.556473s  </td><td class="markdownTableBodyNone">3.151121s  </td><td class="markdownTableBodyNone">0.330100s  </td><td class="markdownTableBodyNone">4.165927s  </td><td class="markdownTableBodyNone">2.944832s  </td><td class="markdownTableBodyNone">19.148453s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/7741140f-a393-4d78-abf1-db1ce7d3a91a" alt="image" width="285" height="177" class="inline"/></p>
-<p><b>O2</b> </p><table class="markdownTable">
+<p><b>-O2</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
 <tr class="markdownTableRowOdd">
@@ -490,7 +499,7 @@ Struktūros rezultatai</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">8.260891s  </td><td class="markdownTableBodyNone">2.604194s  </td><td class="markdownTableBodyNone">0.267753s  </td><td class="markdownTableBodyNone">4.219974s  </td><td class="markdownTableBodyNone">2.988103s  </td><td class="markdownTableBodyNone">18.340915s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/7e93e64e-e9da-4833-9762-747277cd757e" alt="image" width="296" height="184" class="inline"/></p>
-<p><b>O3</b> </p><table class="markdownTable">
+<p><b>-O3</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
 <tr class="markdownTableRowOdd">
@@ -499,9 +508,9 @@ Struktūros rezultatai</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">8.252934s  </td><td class="markdownTableBodyNone">2.676267s  </td><td class="markdownTableBodyNone">0.239616s  </td><td class="markdownTableBodyNone">4.146377s  </td><td class="markdownTableBodyNone">2.929266s  </td><td class="markdownTableBodyNone">18.244461s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/60d940b7-b003-4e5e-9584-25766d01962d" alt="image" width="286" height="180" class="inline"/></p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md47"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md49"></a>
 Klasės rezultatai</h3>
-<p><b>O1</b> </p><table class="markdownTable">
+<p><b>-O1</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
 <tr class="markdownTableRowOdd">
@@ -510,7 +519,7 @@ Klasės rezultatai</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">9.738942s  </td><td class="markdownTableBodyNone">7.377189s  </td><td class="markdownTableBodyNone">0.504411s  </td><td class="markdownTableBodyNone">3.888169s  </td><td class="markdownTableBodyNone">2.811988s  </td><td class="markdownTableBodyNone">24.320699s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/af5c7b5a-083f-4e1d-82b7-073a461358aa" alt="image" width="307" height="189" class="inline"/></p>
-<p><b>O2</b> </p><table class="markdownTable">
+<p><b>-O2</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
 <tr class="markdownTableRowOdd">
@@ -519,7 +528,7 @@ Klasės rezultatai</h3>
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">9.843335s  </td><td class="markdownTableBodyNone">8.089823s  </td><td class="markdownTableBodyNone">0.465144s  </td><td class="markdownTableBodyNone">3.842779s  </td><td class="markdownTableBodyNone">2.826739s  </td><td class="markdownTableBodyNone">25.067821s  </td></tr>
 </table>
 <p><img src="https://github.com/user-attachments/assets/b9693e8c-8d6a-4dc0-8a2b-3ca657390411" alt="image" width="297" height="182" class="inline"/></p>
-<p><b>O3</b> </p><table class="markdownTable">
+<p><b>-O3</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
 <tr class="markdownTableRowOdd">
@@ -530,7 +539,7 @@ Klasės rezultatai</h3>
 <p><img src="https://github.com/user-attachments/assets/bb3d9fc5-f30a-4a52-8aff-54980240dca9" alt="image" width="286" height="176" class="inline"/></p>
 <p>Programos realizacija naudojant struktūras veikia greičiau nei naudojant klases, tačiau klasė užtikrina didesnį duomenų saugumą. Didžiausi laiko skirtumai matomi duomenų rūšiavimo ir dalijimo etapuose. Naudojant klases geriausias rezultatas buco pasiektas su -O1 optimizavimo lygių, tuo tarpu struktūros geriausia greičio rezultatą pasiektas su -O3.</p>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md49"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md51"></a>
 v1.2 rezultatai:</h2>
 <p><b>std::vector -O3</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
@@ -549,7 +558,7 @@ v1.2 rezultatai:</h2>
 <p><img src="https://github.com/user-attachments/assets/c83adbeb-bb27-4eac-906d-1da3443ff3d0" alt="image" width="305" height="475" class="inline"/></p>
 <p>Rezultatai rodo, kad daugiausia laiko prireikia duomenų nuskaitymui. Dabartinė programa, nuskaitant duomenis iš failo, iškart apskaičiuoja ir išsaugo studentų galutinį balą — tai pagreitina rūšiavimą, nes jo metu nebereikia kiekvieną kartą iš naujo skaičiuoti studento galutinio balo.</p>
 <hr  />
- <h2 class="doxsection"><a class="anchor" id="autotoc_md51"></a>
+ <h2 class="doxsection"><a class="anchor" id="autotoc_md53"></a>
 v1.5 rezultatai:</h2>
 <p><b>std::vector -O3</b> </p><table class="markdownTable">
 <tr class="markdownTableHead">
@@ -565,7 +574,26 @@ v1.5 rezultatai:</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">10.475545s  </td><td class="markdownTableBodyNone">1.532275s  </td><td class="markdownTableBodyNone">0.200398s  </td><td class="markdownTableBodyNone">3.054554s  </td><td class="markdownTableBodyNone">2.217484s  </td><td class="markdownTableBodyNone">17.480256s  </td></tr>
 </table>
-<p><img src="https://github.com/user-attachments/assets/36cb6aec-c275-4176-baba-4a8a89b4439d" alt="image" width="244" height="385" class="inline"/> </p>
+<p><img src="https://github.com/user-attachments/assets/36cb6aec-c275-4176-baba-4a8a89b4439d" alt="image" width="244" height="385" class="inline"/></p>
+<hr  />
+<h2 class="doxsection"><a class="anchor" id="autotoc_md55"></a>
+v2.0 rezultatai:</h2>
+<p><b>std::vector -O3</b> </p><table class="markdownTable">
+<tr class="markdownTableHead">
+<th class="markdownTableHeadNone">failas  </th><th class="markdownTableHeadNone">skaitymas  </th><th class="markdownTableHeadNone">rūšiavimas  </th><th class="markdownTableHeadNone">dalijimas  </th><th class="markdownTableHeadNone">rašymas (kietiakai)  </th><th class="markdownTableHeadNone">rašymas (vargšiukai)  </th><th class="markdownTableHeadNone">bendras laikas  </th></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">stud1000.txt  </td><td class="markdownTableBodyNone">0.003441s  </td><td class="markdownTableBodyNone">0.000193s  </td><td class="markdownTableBodyNone">0.000013s  </td><td class="markdownTableBodyNone">0.001214s  </td><td class="markdownTableBodyNone">0.000853s  </td><td class="markdownTableBodyNone">0.005714s  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">stud10000.txt  </td><td class="markdownTableBodyNone">0.014519s  </td><td class="markdownTableBodyNone">0.000983s  </td><td class="markdownTableBodyNone">0.000061s  </td><td class="markdownTableBodyNone">0.004201s  </td><td class="markdownTableBodyNone">0.002736s  </td><td class="markdownTableBodyNone">0.022498s  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">stud100000.txt  </td><td class="markdownTableBodyNone">0.098733s  </td><td class="markdownTableBodyNone">0.007518s  </td><td class="markdownTableBodyNone">0.000527s  </td><td class="markdownTableBodyNone">0.031397s  </td><td class="markdownTableBodyNone">0.022587s  </td><td class="markdownTableBodyNone">0.160762s  </td></tr>
+<tr class="markdownTableRowEven">
+<td class="markdownTableBodyNone">stud1000000.txt  </td><td class="markdownTableBodyNone">0.991592s  </td><td class="markdownTableBodyNone">0.073604s  </td><td class="markdownTableBodyNone">0.006300s  </td><td class="markdownTableBodyNone">0.328529s  </td><td class="markdownTableBodyNone">0.225100s  </td><td class="markdownTableBodyNone">1.625124s  </td></tr>
+<tr class="markdownTableRowOdd">
+<td class="markdownTableBodyNone">stud10000000.txt  </td><td class="markdownTableBodyNone">10.088468s  </td><td class="markdownTableBodyNone">0.841347s  </td><td class="markdownTableBodyNone">0.125651s  </td><td class="markdownTableBodyNone">3.193424s  </td><td class="markdownTableBodyNone">2.307599s  </td><td class="markdownTableBodyNone">16.556488s  </td></tr>
+</table>
+<p><img src="https://github.com/user-attachments/assets/878868e5-18f3-4d0b-a77c-b7120543d2ba" alt="image" width="256" height="407" class="inline"/></p>
+<p>Pritaikius Rule of Five perkelimo metodus išvengiame bereikelingo duomenų kopijavimo, dėl to spartos analizės rezultatai pagerėjo. Lyginant su versija v1.5 10mln. studentų duomenų analizės bendras laikas sumažėjo nuo 17.480256s iki 16.556488s. </p>
 </div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->

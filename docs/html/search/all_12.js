@@ -7,5 +7,6 @@ var searchData=
   ['pavarde_5f_4',['pavarde_',['../class_zmogus.html#a85cd6103a5f887059263d15413a3f081',1,'Zmogus']]],
   ['paz_5',['paz',['../class_studentas.html#a971780f8420ace8a66c3a589371cb1ff',1,'Studentas']]],
   ['perdengtų_20įvesties_20ir_20išvesties_20metodų_20veikimas_6',['Perdengtų įvesties ir išvesties metodų veikimas',['../index.html#autotoc_md24',1,'']]],
-  ['pradinė_20realizacija_7',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]]
+  ['pradinė_20realizacija_7',['Versija v0.1 (pradinė realizacija)',['../index.html#autotoc_md5',1,'']]],
+  ['programos_20įdiegimo_20instrukcija_8',['Programos įdiegimo instrukcija',['../index.html#autotoc_md1',1,'']]]
 ];

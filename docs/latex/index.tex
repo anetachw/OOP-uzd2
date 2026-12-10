@@ -2,7 +2,7 @@
 \hypertarget{index}{}\label{index}\index{$<$strong$>$Studentų valdymo sistema C++$<$/strong$>$@{$<$strong$>$Studentų valdymo sistema C++$<$/strong$>$}}
 \label{index_md__c_1_2_users_2_aneta_2_desktop_2_c_09_09_2_o_o_p-uzd2_2_r_e_a_d_m_e}%
 \Hypertarget{index_md__c_1_2_users_2_aneta_2_desktop_2_c_09_09_2_o_o_p-uzd2_2_r_e_a_d_m_e}%
-\hypertarget{index_autotoc_md1}{}\doxysubsection{\texorpdfstring{Įdiegimo instrukcija}{Įdiegimo instrukcija}}\label{index_autotoc_md1}
+\hypertarget{index_autotoc_md1}{}\doxysubsection{\texorpdfstring{Programos įdiegimo instrukcija}{Programos įdiegimo instrukcija}}\label{index_autotoc_md1}
 Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.\+15) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:
 
 
@@ -120,13 +120,14 @@ Paleidus programą, terminale bus pateikiamas interaktyvus meniu.\+ \+Programo
 \item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 5}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Padalinti studentus į dvi kategorijas ({\itshape vargšiukus\+\_\+ ir \+\_\+kietiakus}).
 \item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 6}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Atlikti spartos analizę (matuojant nuskaitymo, rūšiavimo, dalijimo ir failų rašymo laiką).
 \item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 7}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Atlikti studentų dalijimo strategijų greičio analizę.
-\item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 8}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Išvalyti esamus studentų duomenis atmintyje.
+\item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 8}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Atlikti klasių testavimą \textbackslash{} demonstraciiją.
+\item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 9}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Išvalyti esamus studentų duomenis atmintyje.
 \item \texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*}{\ttfamily 0}\texorpdfstring{$\ast$}{*}\texorpdfstring{$\ast$}{*} – Išeiti iš programos.
 \end{DoxyItemize}
 \end{DoxyEnumerate}
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md5}{}\doxysubsection{\texorpdfstring{Versija v0.\+1 (pradinė realizacija)}{Versija v0.\+1 (pradinė realizacija)}}\label{index_autotoc_md5}
+\hypertarget{index_autotoc_md5}{}\doxysubsection{\texorpdfstring{Versija v0.\+1 (pradinė realizacija)}{Versija v0.\+1 (pradinė realizacija)}}\label{index_autotoc_md5}
 Pirmoji studentų valdymo programos versija orientuota į duomenų apdorojimą naudojant {\ttfamily std::\+vector} konteinerį.\hypertarget{index_autotoc_md6}{}\doxysubsubsection{\texorpdfstring{Pagrindinės funkcijos:}{Pagrindinės funkcijos:}}\label{index_autotoc_md6}
 
 \begin{DoxyItemize}
@@ -269,7 +270,16 @@ Analizuojant {\ttfamily std::\+vector} ir {\ttfamily std::\+list} konteinerių v
 \end{DoxyItemize}
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md30}{}\doxysubsection{\texorpdfstring{Spartos analizė}{Spartos analizė}}\label{index_autotoc_md30}
+\hypertarget{index_autotoc_md30}{}\doxysubsection{\texorpdfstring{Versija v2.\+0}{Versija v2.\+0}}\label{index_autotoc_md30}
+Šioje versijoje realizuota:
+\begin{DoxyItemize}
+\item {\bfseries{Doxygen dokumentacija:}} Sukurta kodo dokumentacija HTML ir La\+Tex formatu. Sugeneruoti failai įkelti į repozicijos katalogą {\ttfamily docs\textbackslash{}}.
+\item {\bfseries{Rule of Three}}: Realizuota penkių metodų taisyklė, {\ttfamily \doxylink{class_studentas}{Studentas}} klasė papildyta perkleimo konstruktoriumi ({\ttfamily \doxylink{class_studentas}{Studentas}(\doxylink{class_studentas}{Studentas}\&\&)}) bei perkelimo priskyrimo operatoriumi ({\ttfamily operator=}).
+\item {\bfseries{Unit testai (Google\+Test):}} Realizuoti vienetiniai testai {\ttfamily \doxylink{class_studentas}{Studentas}} ir {\ttfamily \doxylink{class_zmogus}{Zmogus}} klasėms ({\ttfamily tests/\+test\+\_\+studentas.\+cpp}). Testuojami konstruktoriai, destruktoriai, {\itshape Rule of Five} (kopijavimo ir perkėlimo konstruktoriai bei priskyrimo operatoriai), {\ttfamily gal\+Balas()} skaičiavimai (vidurkis ir mediana), srauto operatoriai ({\ttfamily \texorpdfstring{$<$}{<}\texorpdfstring{$<$}{<}}, {\ttfamily \texorpdfstring{$>$}{>}\texorpdfstring{$>$}{>}}), polimorfizmas bei rūšiavimo komparatoriai.
+\end{DoxyItemize}
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md32}{}\doxysubsection{\texorpdfstring{Spartos analizė}{Spartos analizė}}\label{index_autotoc_md32}
 Spartos analizė atlikta dirbant su {\ttfamily std::\+vector} ir {\ttfamily std::\+list} konteineriais naudojant iš anksto sugeneruotus testinius failus. Kiekvienas testas kartotas 5 kartus, o lentelėje pateikti gautų laiko matavimų vidurkiai sekundėmis.
 
 {\bfseries{Testavimo sistemos parametrai}}
@@ -281,7 +291,7 @@ Spartos analizė atlikta dirbant su {\ttfamily std::\+vector} ir {\ttfamily std:
 \end{DoxyItemize}
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md32}{}\doxysubsection{\texorpdfstring{v0.\+2 rezultatai:}{v0.\+2 rezultatai:}}\label{index_autotoc_md32}
+ \hypertarget{index_autotoc_md34}{}\doxysubsection{\texorpdfstring{v0.\+2 rezultatai:}{v0.\+2 rezultatai:}}\label{index_autotoc_md34}
 {\bfseries{std::\+vector}}
 
 
@@ -300,8 +310,8 @@ stud10000000.\+txt  &7.\+98082  &9.\+890693  &0.\+786643  &3.\+324069  &2.\+4673
 Atlikta spartos analizė įrodo, kad optimizuota programa pasižymi linijiniu laiko sudėtingumu (O(\+N)): padidinus duomenų kiekį 10 kartų, apdorojimo laikas padidėja proporcingai. Pagrindinis programos laiko sąnaudų šaltinis yra nuskaitymo ir rašymo operacijos, tuo tarpu pati duomenų dalijimo operacija atmintyje atliekama labai greitai, net ir su 10 mln. įrašų.
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md34}{}\doxysubsection{\texorpdfstring{v0.\+3 rezultatai:}{v0.\+3 rezultatai:}}\label{index_autotoc_md34}
-\hypertarget{index_autotoc_md35}{}\doxysubsubsection{\texorpdfstring{std::\+vector}{std::\+vector}}\label{index_autotoc_md35}
+ \hypertarget{index_autotoc_md36}{}\doxysubsection{\texorpdfstring{v0.\+3 rezultatai:}{v0.\+3 rezultatai:}}\label{index_autotoc_md36}
+\hypertarget{index_autotoc_md37}{}\doxysubsubsection{\texorpdfstring{std::\+vector}{std::\+vector}}\label{index_autotoc_md37}
 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{failas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{skaitymas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rūšiavimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{dalijimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (kietiakai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (vargšiukai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{bendras laikas}}  \\
@@ -313,7 +323,7 @@ stud10000000.\+txt  &8.\+022778s  &2.\+946046s  &1.\+021856s  &3.\+151983s  &2.\
 \end{DoxyTable}
 
 
-\hypertarget{index_autotoc_md36}{}\doxysubsubsection{\texorpdfstring{std::\+list}{std::\+list}}\label{index_autotoc_md36}
+\hypertarget{index_autotoc_md38}{}\doxysubsubsection{\texorpdfstring{std::\+list}{std::\+list}}\label{index_autotoc_md38}
 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{failas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{skaitymas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rūšiavimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{dalijimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (kietiakai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (vargšiukai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{bendras laikas}}  \\
@@ -332,8 +342,8 @@ Abiejų konteinerių atveju atlikta spartos analizė įrodo, kad optimizuota pro
 Lyginant konteinerių rezultatus std::\+vector duomenų rūšiavimo etape Pasirodė pastebimai greitesnis dirbant su dideliais kiekiais (pvz., prie 10 mln. įrašų atevju vektoriui prireikė \texorpdfstring{$\sim$}{\string~}2.95 s, o sąrašui \texorpdfstring{$\sim$}{\string~}9.91 s). Todėl dirbant su 10 mln. įrašų bendras std::\+vector vykdymo laikas (\texorpdfstring{$\sim$}{\string~}17.41 s ) maždaug 1,5 karto trumpesnis lyginant su std::\+list ( \texorpdfstring{$\sim$}{\string~}25.77 s).
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md38}{}\doxysubsection{\texorpdfstring{v0.\+3.\+1 rezultatai:}{v0.\+3.\+1 rezultatai:}}\label{index_autotoc_md38}
-\hypertarget{index_autotoc_md39}{}\doxysubsubsection{\texorpdfstring{std::\+list}{std::\+list}}\label{index_autotoc_md39}
+ \hypertarget{index_autotoc_md40}{}\doxysubsection{\texorpdfstring{v0.\+3.\+1 rezultatai:}{v0.\+3.\+1 rezultatai:}}\label{index_autotoc_md40}
+\hypertarget{index_autotoc_md41}{}\doxysubsubsection{\texorpdfstring{std::\+list}{std::\+list}}\label{index_autotoc_md41}
 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{failas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{skaitymas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rūšiavimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{dalijimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (kietiakai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (vargšiukai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{bendras laikas}}  \\
@@ -352,8 +362,8 @@ Palyginus v0.\+3 ir v0.\+3.\+1 std::\+list realizacijas paaiškėjo, kad kontein
 Palyginus v0.\+3 std::\+vector ir v0.\+3.\+1 std::\+list rezultatus matome, kad dirbant su std::\+vector, apdorojimo laikas auga nuosekliai. Tuo tarpu std::\+list prie 10 mln. įrašų susiduria su drastišku sulėtėjimu dėl dinaminės atminties fragmentavimo ir rodyklių sekimo. Todėl 10 mln. įrašų atveju bendras std::\+vector vykdymo laikas (\texorpdfstring{$\sim$}{\string~}17.22 s) yra maždaug 8,5 karto trumpesnis lyginant su std::\+list (\texorpdfstring{$\sim$}{\string~}147.41 s).
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md41}{}\doxysubsection{\texorpdfstring{v1.\+0 rezultatai:}{v1.\+0 rezultatai:}}\label{index_autotoc_md41}
-Spartos analizėje studentų dalijimui panaudota greičiausia 3 dalijimo strategija. \hypertarget{index_autotoc_md42}{}\doxysubsubsection{\texorpdfstring{std::\+vector}{std::\+vector}}\label{index_autotoc_md42}
+ \hypertarget{index_autotoc_md43}{}\doxysubsection{\texorpdfstring{v1.\+0 rezultatai:}{v1.\+0 rezultatai:}}\label{index_autotoc_md43}
+Spartos analizėje studentų dalijimui panaudota greičiausia 3 dalijimo strategija. \hypertarget{index_autotoc_md44}{}\doxysubsubsection{\texorpdfstring{std::\+vector}{std::\+vector}}\label{index_autotoc_md44}
 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{failas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{skaitymas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rūšiavimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{dalijimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (kietiakai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (vargšiukai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{bendras laikas}}  \\
@@ -365,7 +375,7 @@ stud10000000.\+txt  &7.\+960285s  &2.\+699411s  &0.\+260887s  &3.\+644756s  &2.\
 \end{DoxyTable}
 
 
-\hypertarget{index_autotoc_md43}{}\doxysubsubsection{\texorpdfstring{std::\+list}{std::\+list}}\label{index_autotoc_md43}
+\hypertarget{index_autotoc_md45}{}\doxysubsubsection{\texorpdfstring{std::\+list}{std::\+list}}\label{index_autotoc_md45}
 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{failas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{skaitymas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rūšiavimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{dalijimas}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (kietiakai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{rašymas (vargšiukai)}}  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}{\bfseries{bendras laikas}}  \\
@@ -382,9 +392,9 @@ stud10000000.\+txt  &11.\+736854s  &21.\+281563s  &5.\+730201s  &12.\+261700s  &
 Remiantis atlikta spartos analize, akivaizdu, kad duomenų konteinerio pasirinkimas turi milžinišką įtaką programos veikimo greičiui, analogiškai kaip ir v0.\+3 versijoje. Pritaikytos 3 strategijos dalijimo funkcijos studentų skaidymą atlieką greičiau tiek std::\+list, tiek std::\+vector atveju.
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md45}{}\doxysubsection{\texorpdfstring{v1.\+1 rezultatai:}{v1.\+1 rezultatai:}}\label{index_autotoc_md45}
-Spartos analizė atlikta naudojant {\ttfamily std::\+vector} konteinerį su 1 mln. ir 10 mln. dydžio failais, palygintas struktūros ir klasės našumas priklausomai nuo kompiliatoriaus optimizavimo lygių ({\ttfamily -\/O1}, {\ttfamily -\/O2}, {\ttfamily -\/O3}).\hypertarget{index_autotoc_md46}{}\doxysubsubsection{\texorpdfstring{Struktūros rezultatai}{Struktūros rezultatai}}\label{index_autotoc_md46}
-{\bfseries{O1}} 
+ \hypertarget{index_autotoc_md47}{}\doxysubsection{\texorpdfstring{v1.\+1 rezultatai:}{v1.\+1 rezultatai:}}\label{index_autotoc_md47}
+Spartos analizė atlikta naudojant {\ttfamily std::\+vector} konteinerį su 1 mln. ir 10 mln. dydžio failais, palygintas struktūros ir klasės našumas priklausomai nuo kompiliatoriaus optimizavimo lygių ({\ttfamily -\/O1}, {\ttfamily -\/O2}, {\ttfamily -\/O3}).\hypertarget{index_autotoc_md48}{}\doxysubsubsection{\texorpdfstring{Struktūros rezultatai}{Struktūros rezultatai}}\label{index_autotoc_md48}
+{\bfseries{-\/O1}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
 stud1000000.\+txt  &0.\+832109s  &0.\+219143s  &0.\+027216s  &0.\+409055s  &0.\+280362s  &1.\+767885s  \\
@@ -394,7 +404,7 @@ stud10000000.\+txt  &8.\+556473s  &3.\+151121s  &0.\+330100s  &4.\+165927s  &2.\
 
 
 
-{\bfseries{O2}} 
+{\bfseries{-\/O2}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
 stud1000000.\+txt  &0.\+801438s  &0.\+191110s  &0.\+019715s  &0.\+408934s  &0.\+285308s  &1.\+706505s  \\
@@ -404,7 +414,7 @@ stud10000000.\+txt  &8.\+260891s  &2.\+604194s  &0.\+267753s  &4.\+219974s  &2.\
 
 
 
-{\bfseries{O3}} 
+{\bfseries{-\/O3}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
 stud1000000.\+txt  &0.\+796783s  &0.\+191255s  &0.\+019776s  &0.\+397536s  &0.\+283427s  &1.\+688778s  \\
@@ -412,8 +422,8 @@ stud10000000.\+txt  &8.\+252934s  &2.\+676267s  &0.\+239616s  &4.\+146377s  &2.\
 \end{DoxyTable}
 
 
-\hypertarget{index_autotoc_md47}{}\doxysubsubsection{\texorpdfstring{Klasės rezultatai}{Klasės rezultatai}}\label{index_autotoc_md47}
-{\bfseries{O1}} 
+\hypertarget{index_autotoc_md49}{}\doxysubsubsection{\texorpdfstring{Klasės rezultatai}{Klasės rezultatai}}\label{index_autotoc_md49}
+{\bfseries{-\/O1}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
 stud1000000.\+txt  &0.\+943241s  &0.\+703081s  &0.\+045670s  &0.\+394757s  &0.\+278275s  &2.\+365024s  \\
@@ -423,7 +433,7 @@ stud10000000.\+txt  &9.\+738942s  &7.\+377189s  &0.\+504411s  &3.\+888169s  &2.\
 
 
 
-{\bfseries{O2}} 
+{\bfseries{-\/O2}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
 stud1000000.\+txt  &0.\+933333s  &0.\+726413s  &0.\+043378s  &0.\+380865s  &0.\+271358s  &2.\+355347s  \\
@@ -433,7 +443,7 @@ stud10000000.\+txt  &9.\+843335s  &8.\+089823s  &0.\+465144s  &3.\+842779s  &2.\
 
 
 
-{\bfseries{O3}} 
+{\bfseries{-\/O3}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
 stud1000000.\+txt  &0.\+929437s  &0.\+727630s  &0.\+042650s  &0.\+388480s  &0.\+270359s  &2.\+358556s  \\
@@ -446,7 +456,7 @@ stud10000000.\+txt  &9.\+775041s  &8.\+034228s  &0.\+489170s  &3.\+936042s  &2.\
 Programos realizacija naudojant struktūras veikia greičiau nei naudojant klases, tačiau klasė užtikrina didesnį duomenų saugumą. Didžiausi laiko skirtumai matomi duomenų rūšiavimo ir dalijimo etapuose. Naudojant klases geriausias rezultatas buco pasiektas su -\/O1 optimizavimo lygių, tuo tarpu struktūros geriausia greičio rezultatą pasiektas su -\/O3.
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md49}{}\doxysubsection{\texorpdfstring{v1.\+2 rezultatai:}{v1.\+2 rezultatai:}}\label{index_autotoc_md49}
+ \hypertarget{index_autotoc_md51}{}\doxysubsection{\texorpdfstring{v1.\+2 rezultatai:}{v1.\+2 rezultatai:}}\label{index_autotoc_md51}
 {\bfseries{std::\+vector -\/O3}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
@@ -463,7 +473,7 @@ stud10000000.\+txt  &10.\+139254s  &1.\+611448s  &0.\+240617s  &3.\+098757s  &2.
 Rezultatai rodo, kad daugiausia laiko prireikia duomenų nuskaitymui. Dabartinė programa, nuskaitant duomenis iš failo, iškart apskaičiuoja ir išsaugo studentų galutinį balą — tai pagreitina rūšiavimą, nes jo metu nebereikia kiekvieną kartą iš naujo skaičiuoti studento galutinio balo.
 
 \DoxyHorRuler{0}
- \hypertarget{index_autotoc_md51}{}\doxysubsection{\texorpdfstring{v1.\+5 rezultatai:}{v1.\+5 rezultatai:}}\label{index_autotoc_md51}
+ \hypertarget{index_autotoc_md53}{}\doxysubsection{\texorpdfstring{v1.\+5 rezultatai:}{v1.\+5 rezultatai:}}\label{index_autotoc_md53}
 {\bfseries{std::\+vector -\/O3}} 
 \begin{DoxyTable}{7}{}{}{1}
 \SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
@@ -475,4 +485,21 @@ stud10000000.\+txt  &10.\+475545s  &1.\+532275s  &0.\+200398s  &3.\+054554s  &2.
 \end{DoxyTable}
 
 
- 
+
+
+\DoxyHorRuler{0}
+\hypertarget{index_autotoc_md55}{}\doxysubsection{\texorpdfstring{v2.\+0 rezultatai:}{v2.\+0 rezultatai:}}\label{index_autotoc_md55}
+{\bfseries{std::\+vector -\/O3}} 
+\begin{DoxyTable}{7}{}{}{1}
+\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}failas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}skaitymas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rūšiavimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}dalijimas  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (kietiakai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}rašymas (vargšiukai)  &\SetCell{c,bg=\tableheadbgcolor,font=\bfseries}bendras laikas  \\
+stud1000.\+txt  &0.\+003441s  &0.\+000193s  &0.\+000013s  &0.\+001214s  &0.\+000853s  &0.\+005714s  \\
+stud10000.\+txt  &0.\+014519s  &0.\+000983s  &0.\+000061s  &0.\+004201s  &0.\+002736s  &0.\+022498s  \\
+stud100000.\+txt  &0.\+098733s  &0.\+007518s  &0.\+000527s  &0.\+031397s  &0.\+022587s  &0.\+160762s  \\
+stud1000000.\+txt  &0.\+991592s  &0.\+073604s  &0.\+006300s  &0.\+328529s  &0.\+225100s  &1.\+625124s  \\
+stud10000000.\+txt  &10.\+088468s  &0.\+841347s  &0.\+125651s  &3.\+193424s  &2.\+307599s  &16.\+556488s  \\
+\end{DoxyTable}
+
+
+
+
+Pritaikius Rule of Five perkelimo metodus išvengiame bereikelingo duomenų kopijavimo, dėl to spartos analizės rezultatai pagerėjo. Lyginant su versija v1.\+5 10mln. studentų duomenų analizės bendras laikas sumažėjo nuo 17.\+480256s iki 16.\+556488s. 
