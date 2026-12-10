@@ -219,7 +219,7 @@ Analizuojant `std::vector` ir `std::list` konteinerių veikimo spartą pastebimi
 ### Versija v2.0
 Šioje versijoje realizuota:
 - **Doxygen dokumentacija:** Sukurta kodo dokumentacija HTML ir LaTex formatu. Sugeneruoti failai įkelti į repozicijos katalogą `docs\`.
-- **Rule of Three**: Realizuota penkių metodų taisyklė, `Studentas` klasė papildyta perkleimo konstruktoriumi (`Studentas(Studentas&&)`) bei perkelimo priskyrimo operatoriumi (`operator=`).
+- **Rule of Five**: Realizuota penkių metodų taisyklė, `Studentas` klasė papildyta perkleimo konstruktoriumi (`Studentas(Studentas&&)`) bei perkelimo priskyrimo operatoriumi (`operator=`).
 - **Unit testai (GoogleTest):** Realizuoti vienetiniai testai `Studentas` ir `Zmogus` klasėms (`tests/test_studentas.cpp`). Testuojami konstruktoriai, destruktoriai, *Rule of Five* (kopijavimo ir perkėlimo konstruktoriai bei priskyrimo operatoriai), `galBalas()` skaičiavimai (vidurkis ir mediana), srauto operatoriai (`<<`, `>>`), polimorfizmas bei rūšiavimo komparatoriai.
 
 ---
