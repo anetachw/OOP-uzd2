@@ -1,6 +1,6 @@
 # **Studentų valdymo sistema C++**
 
-### Įdiegimo instrukcija
+### Programos įdiegimo instrukcija
 
 Prieš kompiliuojant ir paleidžiant projektą įsitikinkite, kad jūsų kompiuteryje yra įdiegtas C++ kompiliatorius bei CMake (version 3.15) įrankiai. Jei neturite kompilatoriaus, teminale atlikite šiuos žingsnius:
 
@@ -86,7 +86,8 @@ Paleidus programą, terminale bus pateikiamas interaktyvus meniu. Programos ei
     - **`5`** – Padalinti studentus į dvi kategorijas (_vargšiukus_ ir _kietiakus_).
     - **`6`** – Atlikti spartos analizę (matuojant nuskaitymo, rūšiavimo, dalijimo ir failų rašymo laiką).
     - **`7`** – Atlikti studentų dalijimo strategijų greičio analizę.
-    - **`8`** – Išvalyti esamus studentų duomenis atmintyje.
+    - **`8`** – Atlikti klasių testavimą \ demonstraciiją.
+    - **`9`** – Išvalyti esamus studentų duomenis atmintyje.
     - **`0`** – Išeiti iš programos.
 
 ---
